@@ -19,31 +19,52 @@ const category = ref(localStorage.getItem(CHAPTER_KEY) || chapters[0])
 const loaded = ref(false)
 const refVocabulary = reactive(vocabulary)
 const wordList = computed(() => {
-  const result = structuredClone(vocabulary) // deep clone
-  // const keywordValue = keyword.value.trim().toLowerCase()
+  const keywordValue = keyword.value.trim().toLowerCase()
   const categoryValue = category.value
 
-  if (categoryValue !== '') {
-    // for (const key in result) {
-    //   if (key !== categoryValue)
-    //     delete result[key]
-    // }
-    return { [categoryValue]: result[categoryValue] }
-  }
+  // 先按章节选择过滤
+  let targetChapters = {}
+  if (categoryValue)
+    targetChapters = { [categoryValue]: vocabulary[categoryValue] }
+  else
+    targetChapters = vocabulary
 
-  /* if (keywordValue !== '') {
-    for (const key in result) {
-      const category = result[key]
-      const words = []
-      category.words.forEach((group) => {
-        words.push(group.filter((item) => {
-          return item.word.toLowerCase().includes(keywordValue)
-        }))
+  // 无关键词时直接返回所有章节
+  if (!keywordValue) return targetChapters
+
+  // 有关键词时，模糊匹配 word、meaning、example
+  const result = {}
+  for (const [chapterKey, chapter] of Object.entries(targetChapters)) {
+    const filteredGroups = []
+    for (const group of chapter.words) {
+      const filteredItems = group.filter((item) => {
+        // 匹配单词数组
+        const wordMatch = item.word.some(w => w.toLowerCase().includes(keywordValue))
+        // 匹配词义
+        const meaningMatch = item.meaning.includes(keywordValue)
+        // 匹配例句
+        const exampleMatch = item.example?.toLowerCase().includes(keywordValue)
+        return wordMatch || meaningMatch || exampleMatch
       })
-      category.words = words
+      if (filteredItems.length > 0)
+        filteredGroups.push(filteredItems)
     }
-  } */
-  return {}
+    if (filteredGroups.length > 0) {
+      result[chapterKey] = {
+        ...chapter,
+        words: filteredGroups,
+        groupCount: filteredGroups.length,
+        wordCount: filteredGroups.reduce((sum, g) => sum + g.length, 0),
+      }
+    }
+  }
+  return result
+})
+
+// 搜索匹配到的章节数量
+const searchResultCount = computed(() => {
+  if (!keyword.value.trim()) return 0
+  return Object.keys(wordList.value).length
 })
 
 watch(category, (newVal, oldVal) => {
@@ -56,17 +77,17 @@ function calcStats() {
   let missing = 0
   let correct = 0
   if (isTrainingModel.value) {
-    const cur = refVocabulary[category.value]
-    // 遍历所有单词的属性
-    for (const group of cur.words) {
-      for (const item of group) {
-        if (item.spellValue) {
-          if (item.spellError)
-            error++
-          else
-            correct++
+    for (const chapter of Object.values(wordList.value)) {
+      for (const group of chapter.words) {
+        for (const item of group) {
+          if (item.spellValue) {
+            if (item.spellError)
+              error++
+            else
+              correct++
+          }
+          else { missing++ }
         }
-        else { missing++ }
       }
     }
   }
@@ -182,20 +203,44 @@ function getInputStyleClass(item) {
 }
 
 function copyAllError() {
-  const words = refVocabulary[category.value].words
   const errorWords = []
-  for (const group of words) {
-    for (const item of group) {
-      if (item.spellError)
-        errorWords.push(`${item.word} ${item.pos} ${item.meaning}`)
+  for (const chapter of Object.values(wordList.value)) {
+    for (const group of chapter.words) {
+      for (const item of group) {
+        if (item.spellError)
+          errorWords.push(`${item.word} ${item.pos} ${item.meaning}`)
+      }
     }
   }
   navigator.clipboard.writeText(errorWords.join('\n\n'))
+}
+
+function scrollToChapter(chapterKey) {
+  const el = document.getElementById(`chapter_${chapterKey}`)
+  if (el)
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' })
 }
 </script>
 
 <template>
   <div class="px-4 pt-6 2xl:px-0">
+  <div class="mb-4 flex items-center gap-2">
+    <div class="relative w-80">
+      <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+        <svg class="h-4 w-4 text-gray-500 dark:text-gray-400" aria-hidden="true"
+          xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z" />
+        </svg>
+      </div>
+      <input v-model="keyword" type="search"
+        class="block w-full border border-gray-300 rounded-lg bg-gray-50 p-2.5 pl-10 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400"
+        placeholder="搜索单词、词义、例句...">
+    </div>
+    <span v-if="keyword.trim()" class="text-sm text-gray-500 dark:text-gray-400">
+      命中 {{ searchResultCount }} 个章节
+    </span>
+  </div>
     <div class="border border-gray-200 rounded-lg bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800 sm:p-6">
       <!-- Card header -->
       <div class="items-center justify-between lg:flex">
@@ -211,9 +256,9 @@ function copyAllError() {
               v-model="category"
               class="block w-full flex-1 border border-gray-300 rounded-lg bg-gray-50 p-2.5 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400"
             >
-              <!-- <option value="">
+              <option value="">
                 全部章节
-              </option> -->
+              </option>
               <option v-for="(_, k) in refVocabulary" :key="k" :value="k">
                 {{ k }}
               </option>
@@ -294,84 +339,94 @@ function copyAllError() {
                   </tr>
                 </thead>
                 <tbody class="bg-white dark:bg-gray-800">
-                  <tr class="bg-hex-f3f3f3">
-                    <td
-                      colspan="7"
-                      class="px-4 py-6 text-sm font-normal text-gray-900 dark:bg-gray-500 dark:text-white"
-                    >
-                      <div class="flex flex-row">
-                        <div class="flex flex-1 items-center">
-                          <span class="text-lg">{{ category }}</span>
-                          （ {{ refVocabulary[category].groupCount }} 组 {{ refVocabulary[category].wordCount }} 个词 ）
-                        </div>
-                        <div class="justify-items-end">
-                          <audio controls class="chapter">
-                            <source :src="`vocabulary/audio/${refVocabulary[category].audio}`" type="audio/mpeg">
-                          </audio>
-                        </div>
-                      </div>
-                    </td>
-                  </tr>
-                  <template v-for="(wordGroup, i) of refVocabulary[category].words" :key="wordGroup.label">
-                    <tr
-                      v-for="item of wordGroup"
-                      v-show="(isTrainingModel && (isOnlyShowErrors ? item.spellError : true)) || !isTrainingModel" :id="`tr_${item.id}`"
-                      :key="item.id"
-                      :class="{ 'bg-gray-50 dark:bg-gray-700': item.id % 2 === 0, [`group-color-${i % 15}`]: true }" class="text-sm text-gray-900 dark:text-white"
-                    >
-                      <td class="p-4">
-                        {{ item.id }}
-                      </td>
-                      <td>
-                        <i
-                          class="i-ph-speaker-simple-high-bold inline-block cursor-pointer"
-                          @click="play(`vocabulary/audio/${category}/${item.word[0]}.mp3`)"
-                        />
-
-                        <template v-if="isTrainingModel">
-                          <i
-                            :class="`${item.showSource ? 'i-ph-eye-slash-bold' : 'i-ph-eye-bold'} inline-block cursor-pointer ml-4`"
-                            title="显示原词" @click="item.showSource = !item.showSource"
-                          />
-                          <input
-                            :id="item.id" autocomplete="off" :class="getInputStyleClass(item)"
-                            type="text"
-                            @focusout="onInputFocusOut($event, item)" 
-                            @focusin="onInputFocusIn($event, `vocabulary/audio/${category}/${item.word[0]}.mp3`)" 
-                            @keydown="onInputKeydown"
-                          >
-                        </template>
-                      </td>
-                      <td class="group relative whitespace-nowrap p-4">
-                        <div v-if="!isTrainingModel || item.showSource || (isTrainingModel && isOnlyShowErrors && item.spellError) || isShowSource">
-                          <p v-for="w in item.word" :key="w">
-                            <a
-                              class="hover:underline" :title="`在剑桥词典中查询 ${w}`" target="_blank"
-                              :href="`https://dictionary.cambridge.org/dictionary/english-chinese-simplified/${w}`"
-                            >{{ w }}</a>
-                          </p>
-
-                          <div
-                            class="absolute right-0 top-0 hidden h-100% items-center group-hover:flex"
-                            @click="copyText(item)"
-                          >
-                            <i class="i-ph-copy block cursor-pointer px-4" />
+                  <template v-for="(chapter, chapterKey) in wordList" :key="chapterKey">
+                    <tr :id="`chapter_${chapterKey}`" class="bg-hex-f3f3f3">
+                      <td
+                        colspan="7"
+                        class="px-4 py-6 text-sm font-normal text-gray-900 dark:bg-gray-500 dark:text-white"
+                      >
+                        <div class="flex flex-row">
+                          <div class="flex flex-1 items-center">
+                            <span
+                              v-if="keyword.trim() && chapterKey !== category"
+                              class="mr-2 cursor-pointer text-blue-600 hover:underline"
+                              :title="`跳转到 ${chapterKey}`"
+                              @click="scrollToChapter(chapterKey)"
+                            >
+                              <i class="i-ph-arrow-right-bold inline-block" />
+                            </span>
+                            <span class="text-lg">{{ chapterKey }}</span>
+                            （ {{ chapter.groupCount }} 组 {{ chapter.wordCount }} 个词 ）
+                          </div>
+                          <div class="justify-items-end">
+                            <audio controls class="chapter">
+                              <source :src="`vocabulary/audio/${chapter.audio}`" type="audio/mpeg">
+                            </audio>
                           </div>
                         </div>
                       </td>
-                      <td style="font-style: italic; font-family: times;">
-                        {{ item.pos }}
-                      </td>
-                      <td class="p-4">
-                        {{ isShowMeaning ? item.meaning : '' }}
-                      </td>
-                      <td class="p-4">
-                        {{ isTrainingModel ? '' : item.example }}
-                      </td>
-                      <td class="p-4">
-                        {{ isTrainingModel ? '' : item.extra }}
-                      </td>
                     </tr>
+                    <template v-for="(wordGroup, i) of chapter.words" :key="wordGroup.label">
+                      <tr
+                        v-for="item of wordGroup"
+                        v-show="(isTrainingModel && (isOnlyShowErrors ? item.spellError : true)) || !isTrainingModel" :id="`tr_${item.id}`"
+                        :key="item.id"
+                        :class="{ 'bg-gray-50 dark:bg-gray-700': item.id % 2 === 0, [`group-color-${i % 15}`]: true }" class="text-sm text-gray-900 dark:text-white"
+                      >
+                        <td class="p-4">
+                          {{ item.id }}
+                        </td>
+                        <td>
+                          <i
+                            class="i-ph-speaker-simple-high-bold inline-block cursor-pointer"
+                            @click="play(`vocabulary/audio/${chapterKey}/${item.word[0]}.mp3`)"
+                          />
+
+                          <template v-if="isTrainingModel">
+                            <i
+                              :class="`${item.showSource ? 'i-ph-eye-slash-bold' : 'i-ph-eye-bold'} inline-block cursor-pointer ml-4`"
+                              title="显示原词" @click="item.showSource = !item.showSource"
+                            />
+                            <input
+                              :id="item.id" autocomplete="off" :class="getInputStyleClass(item)"
+                              type="text"
+                              @focusout="onInputFocusOut($event, item)"
+                              @focusin="onInputFocusIn($event, `vocabulary/audio/${chapterKey}/${item.word[0]}.mp3`)"
+                              @keydown="onInputKeydown"
+                            >
+                          </template>
+                        </td>
+                        <td class="group relative whitespace-nowrap p-4">
+                          <div v-if="!isTrainingModel || item.showSource || (isTrainingModel && isOnlyShowErrors && item.spellError) || isShowSource">
+                            <p v-for="w in item.word" :key="w">
+                              <a
+                                class="hover:underline" :title="`在剑桥词典中查询 ${w}`" target="_blank"
+                                :href="`https://dictionary.cambridge.org/dictionary/english-chinese-simplified/${w}`"
+                              >{{ w }}</a>
+                            </p>
+
+                            <div
+                              class="absolute right-0 top-0 hidden h-100% items-center group-hover:flex"
+                              @click="copyText(item)"
+                            >
+                              <i class="i-ph-copy block cursor-pointer px-4" />
+                            </div>
+                          </div>
+                        </td>
+                        <td style="font-style: italic; font-family: times;">
+                          {{ item.pos }}
+                        </td>
+                        <td class="p-4">
+                          {{ isShowMeaning ? item.meaning : '' }}
+                        </td>
+                        <td class="p-4">
+                          {{ isTrainingModel ? '' : item.example }}
+                        </td>
+                        <td class="p-4">
+                          {{ isTrainingModel ? '' : item.extra }}
+                        </td>
+                      </tr>
+                    </template>
                   </template>
                 </tbody>
               </table>

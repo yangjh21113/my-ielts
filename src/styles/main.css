@@ -4,6 +4,9 @@
   flex-direction: column;
 }
 
+* {
+    outline: none;
+}
 .group-color-10 {
     border-left: 8px solid #c5e4d4;
 }
