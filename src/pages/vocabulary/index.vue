@@ -5,11 +5,15 @@ import vocabulary from './vocabulary'
 const CHAPTER_KEY = 'vocabulary_chapter'
 
 const isTrainingModel = ref(false)
+const isSentenceModel = ref(false)
 const isShowMeaning = ref(true)
 const isAutoPlayWordAudio = ref(true)
 const isOnlyShowErrors = ref(false)
 const isFinishTraining = ref(false)
 const isShowSource = ref(false)
+
+// 是否处于练习模式（单词或句子），两个开关互斥，但模板里统一按「练习中」处理
+const isPracticeModel = computed(() => isTrainingModel.value || isSentenceModel.value)
 
 // 每个单词是否点开「眼睛」显示原词，用响应式 Map 记录（item 本身来自原始数据对象，不是响应式的）
 const showSourceMap = reactive({})
@@ -140,11 +144,44 @@ watch(category, (newVal, oldVal) => {
   localStorage.setItem(CHAPTER_KEY, newVal)
 })
 
+// 清空当前练习进度：输入框内容、作答状态、眼睛展开、统计
+function resetTrainingInputs() {
+  isFinishTraining.value = false
+  isOnlyShowErrors.value = false
+  for (const el of document.querySelectorAll('.word-input'))
+    el.value = ''
+  for (const chapter of Object.values(vocabulary)) {
+    for (const group of chapter.words) {
+      for (const item of group) {
+        item.spellValue = ''
+        item.spellError = false
+      }
+    }
+  }
+  for (const k of Object.keys(showSourceMap))
+    delete showSourceMap[k]
+  trainingStats.value = calcStats()
+}
+
+// 单词练习 / 句子练习互斥：开启一个时关掉另一个，并清空旧进度
+watch(isTrainingModel, (v) => {
+  if (v) {
+    isSentenceModel.value = false
+    resetTrainingInputs()
+  }
+})
+watch(isSentenceModel, (v) => {
+  if (v) {
+    isTrainingModel.value = false
+    resetTrainingInputs()
+  }
+})
+
 function calcStats() {
   let error = 0
   let missing = 0
   let correct = 0
-  if (isTrainingModel.value) {
+  if (isPracticeModel.value) {
     for (const chapter of Object.values(wordList.value)) {
       for (const group of chapter.words) {
         for (const item of group) {
@@ -222,7 +259,8 @@ function play(audioPath) {
 }
 
 function copyText(item) {
-  const text = `${item.word} ${item.pos} ${item.meaning}`
+  // 句子练习模式：复制例句；其它模式复制「单词 词性 词义」
+  const text = isSentenceModel.value ? (item.example || '') : `${item.word} ${item.pos} ${item.meaning}`
   navigator.clipboard.writeText(text)
 }
 
@@ -231,8 +269,10 @@ function onInputKeydown(e) {
   const { key, target } = e
   // console.log(key, target.id)
   if (key === 'Enter') {
+    // textarea 里 Enter 默认换行，这里统一阻止，只用于跳下一个练习框
+    e.preventDefault()
     // 按当前 DOM 顺序切换到下一个可见的练习输入框（乱序后不能再用 id 加 1，那还是原始顺序）
-    const inputs = [...document.querySelectorAll('input.word-input')].filter(el => el.offsetParent !== null)
+    const inputs = [...document.querySelectorAll('.word-input')].filter(el => el.offsetParent !== null)
     const next = inputs[inputs.indexOf(target) + 1]
     if (next)
       next.focus()
@@ -244,16 +284,28 @@ function onInputFocusIn(e, audioPath) {
     play(audioPath)
 }
 
+// 归一化答案：小写、合并连续空白、去首尾空白（标点保留，用于例句对比）
+function normalizeAnswer(s) {
+  return s.trim().toLowerCase().replace(/\s+/g, ' ')
+}
+
+// 判断当前输入是否等于目标：句子模式比例句，单词模式比单词
+function isCorrectAnswer(item, raw) {
+  if (isSentenceModel.value)
+    return normalizeAnswer(raw) === normalizeAnswer(item.example || '')
+  return item.word.map(v => v.toLowerCase().trim()).includes(raw.toLowerCase().trim())
+}
+
 function onInputFocusOut(e, item) {
   const { target } = e
-  const spellValue = target.value.toLowerCase().trim()
-  if (spellValue.length < 1) {
+  const raw = target.value
+  if (raw.trim().length < 1) {
     item.spellValue = ''
     item.spellError = false
   }
   else {
-    item.spellValue = spellValue
-    item.spellError = !item.word.map(v => v.toLowerCase().trim()).includes(spellValue)
+    item.spellValue = isSentenceModel.value ? normalizeAnswer(raw) : raw.toLowerCase().trim()
+    item.spellError = !isCorrectAnswer(item, raw)
   }
   trainingStats.value = calcStats()
 }
@@ -273,13 +325,33 @@ function getInputStyleClass(item) {
   return cls.normal
 }
 
+// 句子练习的 textarea 样式：根据作答对错着色（不带 w-full，避免撑满整行导致和图标换行）
+function getSentenceStyleClass(item) {
+  const cls = {
+    error: 'ml-4 mr-4 align-middle bg-red-50 border border-red-500 text-red-900 placeholder-red-700 text-sm rounded-lg focus:ring-red-500 dark:bg-gray-700 focus:border-red-500 inline-block p-2.5 dark:text-red-500 dark:placeholder-red-500 dark:border-red-500',
+    normal: 'ml-4 mr-4 align-middle inline-block border border-gray-300 rounded-lg bg-gray-50 p-2.5 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400',
+    success: 'ml-4 mr-4 align-middle bg-green-50 border border-green-500 text-green-900 dark:text-green-400 placeholder-green-700 dark:placeholder-green-500 text-sm rounded-lg focus:ring-green-500 focus:border-green-500 inline-block p-2.5 dark:bg-gray-700 dark:border-green-500',
+  }
+  if (isFinishTraining.value) {
+    if (item.spellError)
+      return cls.error
+    if (item.spellValue.length > 0 && !item.spellError)
+      return cls.success
+  }
+  return cls.normal
+}
+
 function copyAllError() {
   const errorWords = []
   for (const chapter of Object.values(wordList.value)) {
     for (const group of chapter.words) {
       for (const item of group) {
-        if (item.spellError)
-          errorWords.push(`${item.word} ${item.pos} ${item.meaning}`)
+        if (item.spellError) {
+          if (isSentenceModel.value)
+            errorWords.push(item.example)
+          else
+            errorWords.push(`${item.word} ${item.pos} ${item.meaning}`)
+        }
       }
     }
   }
@@ -358,23 +430,30 @@ function scrollToChapter(chapterKey) {
               <div
                 class="peer relative h-6 w-11 rounded-full bg-gray-200 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:border after:border-gray-300 dark:border-gray-600 after:rounded-full after:bg-white dark:bg-gray-700 peer-checked:bg-blue-600 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 after:transition-all after:content-[''] peer-checked:after:translate-x-full peer-checked:after:border-white dark:peer-focus:ring-blue-800 rtl:peer-checked:after:-translate-x-full"
               />
-              <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300">练习模式</span>
+              <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300">单词练习</span>
             </label>
-            <label v-if="isTrainingModel" class="ml-2 inline-flex cursor-pointer items-center">
+            <label class="ml-2 inline-flex cursor-pointer items-center">
+              <input v-model="isSentenceModel" type="checkbox" class="peer sr-only">
+              <div
+                class="peer relative h-6 w-11 rounded-full bg-gray-200 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:border after:border-gray-300 dark:border-gray-600 after:rounded-full after:bg-white dark:bg-gray-700 peer-checked:bg-blue-600 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 after:transition-all after:content-[''] peer-checked:after:translate-x-full peer-checked:after:border-white dark:peer-focus:ring-blue-800 rtl:peer-checked:after:-translate-x-full"
+              />
+              <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300">句子练习</span>
+            </label>
+            <label v-if="isPracticeModel" class="ml-2 inline-flex cursor-pointer items-center">
               <input v-model="isShowMeaning" type="checkbox" class="peer sr-only">
               <div
                 class="peer relative h-6 w-11 rounded-full bg-gray-200 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:border after:border-gray-300 dark:border-gray-600 after:rounded-full after:bg-white dark:bg-gray-700 peer-checked:bg-blue-600 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 after:transition-all after:content-[''] peer-checked:after:translate-x-full peer-checked:after:border-white dark:peer-focus:ring-blue-800 rtl:peer-checked:after:-translate-x-full"
               />
               <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300">释义</span>
             </label>
-            <label v-if="isTrainingModel" class="ml-2 inline-flex cursor-pointer items-center">
+            <label v-if="isPracticeModel" class="ml-2 inline-flex cursor-pointer items-center">
               <input v-model="isShowSource" type="checkbox" class="peer sr-only">
               <div
                 class="peer relative h-6 w-11 rounded-full bg-gray-200 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:border after:border-gray-300 dark:border-gray-600 after:rounded-full after:bg-white dark:bg-gray-700 peer-checked:bg-blue-600 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 after:transition-all after:content-[''] peer-checked:after:translate-x-full peer-checked:after:border-white dark:peer-focus:ring-blue-800 rtl:peer-checked:after:-translate-x-full"
               />
-              <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300">原词</span>
+              <span class="ms-3 text-sm font-medium text-gray-900 dark:text-gray-300">{{ isSentenceModel ? '原句' : '原词' }}</span>
             </label>
-            <label v-if="isTrainingModel" class="ml-2 inline-flex cursor-pointer items-center">
+            <label v-if="isPracticeModel" class="ml-2 inline-flex cursor-pointer items-center">
               <input v-model="isAutoPlayWordAudio" type="checkbox" class="peer sr-only">
               <div
                 class="peer relative h-6 w-11 rounded-full bg-gray-200 after:absolute after:start-[2px] after:top-[2px] after:h-5 after:w-5 after:border after:border-gray-300 dark:border-gray-600 after:rounded-full after:bg-white dark:bg-gray-700 peer-checked:bg-blue-600 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-blue-300 after:transition-all after:content-[''] peer-checked:after:translate-x-full peer-checked:after:border-white dark:peer-focus:ring-blue-800 rtl:peer-checked:after:-translate-x-full"
@@ -449,7 +528,7 @@ function scrollToChapter(chapterKey) {
                     <template v-for="(wordGroup, i) of chapter.words" :key="wordGroup.label">
                       <tr
                         v-for="item of wordGroup"
-                        v-show="(isTrainingModel && (isOnlyShowErrors ? item.spellError : true)) || !isTrainingModel" :id="`tr_${item.id}`"
+                        v-show="(isPracticeModel && (isOnlyShowErrors ? item.spellError : true)) || !isPracticeModel" :id="`tr_${item.id}`"
                         :key="item.id"
                         :class="{ 'bg-gray-50 dark:bg-gray-700': item.id % 2 === 0, [`group-color-${i % 15}`]: true }" class="text-sm text-gray-900 dark:text-white"
                       >
@@ -459,34 +538,50 @@ function scrollToChapter(chapterKey) {
                         <td class="p-4">
                           {{ item.id }}
                         </td>
-                        <td>
+                        <td class="whitespace-nowrap">
                           <i
-                            class="i-ph-speaker-simple-high-bold inline-block cursor-pointer"
+                            class="i-ph-speaker-simple-high-bold inline-block cursor-pointer""
                             @click="play(`vocabulary/audio/${chapterKey}/${item.word[0]}.mp3`)"
                           />
 
-                          <template v-if="isTrainingModel">
+                          <template v-if="isPracticeModel">
                             <i
                               :class="`${showSourceMap[item.id] ? 'i-ph-eye-slash-bold' : 'i-ph-eye-bold'} inline-block cursor-pointer ml-4`"
-                              title="显示原词" @click="showSourceMap[item.id] = !showSourceMap[item.id]"
+                              :title="isSentenceModel ? '显示原句' : '显示原词'" @click="showSourceMap[item.id] = !showSourceMap[item.id]"
                             />
                             <input
+                              v-if="!isSentenceModel"
                               :id="item.id" autocomplete="off" class="word-input" :class="getInputStyleClass(item)"
                               type="text"
                               @focusout="onInputFocusOut($event, item)"
                               @focusin="onInputFocusIn($event, `vocabulary/audio/${chapterKey}/${item.word[0]}.mp3`)"
                               @keydown="onInputKeydown"
                             >
+                            <textarea
+                              v-else
+                              :id="item.id" autocomplete="off" rows="2" class="word-input" style="width: calc(100% - 64px);"
+                              :class="getSentenceStyleClass(item)"
+                              @focusout="onInputFocusOut($event, item)"
+                              @focusin="onInputFocusIn($event, `vocabulary/audio/${chapterKey}/${item.word[0]}.mp3`)"
+                              @keydown="onInputKeydown"
+                            />
                           </template>
                         </td>
                         <td class="group relative whitespace-nowrap p-4">
-                          <div v-if="!isTrainingModel || showSourceMap[item.id] || (isTrainingModel && isOnlyShowErrors && item.spellError) || isShowSource">
-                            <p v-for="w in item.word" :key="w">
-                              <a
-                                class="hover:underline" :title="`在剑桥词典中查询 ${w}`" target="_blank"
-                                :href="`https://dictionary.cambridge.org/dictionary/english-chinese-simplified/${w}`"
-                              >{{ w }}</a>
-                            </p>
+                          <div v-if="!isPracticeModel || showSourceMap[item.id] || (isPracticeModel && isOnlyShowErrors && item.spellError) || isShowSource">
+                            <template v-if="isSentenceModel">
+                              <p class="max-w-[300px] whitespace-normal break-words">
+                                {{ item.example }}
+                              </p>
+                            </template>
+                            <template v-else>
+                              <p v-for="w in item.word" :key="w">
+                                <a
+                                  class="hover:underline" :title="`在剑桥词典中查询 ${w}`" target="_blank"
+                                  :href="`https://dictionary.cambridge.org/dictionary/english-chinese-simplified/${w}`"
+                                >{{ w }}</a>
+                              </p>
+                            </template>
 
                             <div
                               class="absolute right-0 top-0 hidden h-100% items-center group-hover:flex"
@@ -503,10 +598,10 @@ function scrollToChapter(chapterKey) {
                           {{ isShowMeaning ? item.meaning : '' }}
                         </td>
                         <td class="p-4">
-                          {{ isTrainingModel ? '' : item.example }}
+                          {{ isPracticeModel ? '' : item.example }}
                         </td>
                         <td class="p-4">
-                          {{ isTrainingModel ? '' : item.extra }}
+                          {{ isPracticeModel ? '' : item.extra }}
                         </td>
                       </tr>
                     </template>
@@ -520,11 +615,11 @@ function scrollToChapter(chapterKey) {
       <!-- Card Footer -->
       <div class="flex items-center justify-between pt-3 sm:pt-6">
         <div>
-          <p v-if="isTrainingModel">
+          <p v-if="isPracticeModel">
             {{ trainingStats }}
           </p>
         </div>
-        <div v-if="isTrainingModel" class="flex-shrink-0">
+        <div v-if="isPracticeModel" class="flex-shrink-0">
           <button
             type="button"
             class="rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
