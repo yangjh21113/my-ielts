@@ -120,6 +120,21 @@ const searchResultCount = computed(() => {
   return Object.keys(wordList.value).length
 })
 
+// 从 1 开始、按当前展示顺序给每个单词编序号（乱序后和 item.id 不同）。key 用稳定的 item.id
+const displayOrderMap = computed(() => {
+  const map = {}
+  let n = 0
+  for (const chapter of Object.values(wordList.value)) {
+    for (const group of chapter.words) {
+      for (const item of group) {
+        n++
+        map[item.id] = n
+      }
+    }
+  }
+  return map
+})
+
 watch(category, (newVal, oldVal) => {
   // console.log(newVal, oldVal)
   localStorage.setItem(CHAPTER_KEY, newVal)
@@ -378,6 +393,9 @@ function scrollToChapter(chapterKey) {
                 <thead class="bg-gray-50 dark:bg-gray-700">
                   <tr>
                     <th class="p-4 text-left text-xs font-medium tracking-wider text-gray-500 dark:text-white">
+                      序号
+                    </th>
+                    <th class="p-4 text-left text-xs font-medium tracking-wider text-gray-500 dark:text-white">
                       #
                     </th>
                     <th class="p-4 text-xs font-medium tracking-wider text-gray-500 dark:text-white">
@@ -404,7 +422,7 @@ function scrollToChapter(chapterKey) {
                   <template v-for="(chapter, chapterKey) in wordList" :key="chapterKey">
                     <tr :id="`chapter_${chapterKey}`" class="bg-hex-f3f3f3">
                       <td
-                        colspan="7"
+                        colspan="8"
                         class="px-4 py-6 text-sm font-normal text-gray-900 dark:bg-gray-500 dark:text-white"
                       >
                         <div class="flex flex-row">
@@ -435,6 +453,9 @@ function scrollToChapter(chapterKey) {
                         :key="item.id"
                         :class="{ 'bg-gray-50 dark:bg-gray-700': item.id % 2 === 0, [`group-color-${i % 15}`]: true }" class="text-sm text-gray-900 dark:text-white"
                       >
+                        <td class="p-4">
+                          {{ displayOrderMap[item.id] }}
+                        </td>
                         <td class="p-4">
                           {{ item.id }}
                         </td>
