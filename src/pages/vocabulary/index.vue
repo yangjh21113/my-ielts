@@ -11,6 +11,27 @@ const isOnlyShowErrors = ref(false)
 const isFinishTraining = ref(false)
 const isShowSource = ref(false)
 
+// 每个单词是否点开「眼睛」显示原词，用响应式 Map 记录（item 本身来自原始数据对象，不是响应式的）
+const showSourceMap = reactive({})
+
+// 乱序触发器：点击「打乱顺序」时自增，驱动 wordList computed 重新随机。不持久化，刷新回 0 即恢复原序
+const shuffleTrigger = ref(0)
+
+// Fisher-Yates 洗牌：返回新数组，不 mutate 原数组（保护 vocabulary 源数据）
+function shuffleArray(arr) {
+  const a = [...arr]
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+
+// 点击「打乱顺序」：触发器自增，wordList computed 随之重新洗牌一次
+function shuffleNow() {
+  shuffleTrigger.value++
+}
+
 const trainingStats = ref('')
 const keyword = ref('')
 const chapters = Object.keys(vocabulary)
@@ -21,6 +42,8 @@ const refVocabulary = reactive(vocabulary)
 const wordList = computed(() => {
   const keywordValue = keyword.value.trim().toLowerCase()
   const categoryValue = category.value
+  // 读取触发器以建立响应式依赖；> 0 时对分组内单词顺序随机打乱
+  const shouldShuffle = shuffleTrigger.value > 0
 
   // 先按章节选择过滤
   let targetChapters = {}
@@ -30,7 +53,16 @@ const wordList = computed(() => {
     targetChapters = vocabulary
 
   // 无关键词时直接返回所有章节
-  if (!keywordValue) return targetChapters
+  if (!keywordValue) {
+    if (!shouldShuffle)
+      return targetChapters
+
+    // 乱序态：对每个章节的每个分组内单词顺序随机打乱，保留章节/分组结构与计数
+    const shuffled = {}
+    for (const [chapterKey, chapter] of Object.entries(targetChapters))
+      shuffled[chapterKey] = { ...chapter, words: chapter.words.map(g => shuffleArray(g)) }
+    return shuffled
+  }
 
   // 有关键词时，模糊匹配 word、meaning、example
   const result = {}
@@ -47,7 +79,7 @@ const wordList = computed(() => {
         return wordMatch || meaningMatch || exampleMatch
       })
       if (filteredItems.length > 0)
-        filteredGroups.push(filteredItems)
+        filteredGroups.push(shouldShuffle ? shuffleArray(filteredItems) : filteredItems)
     }
     if (filteredGroups.length > 0) {
       result[chapterKey] = {
@@ -63,7 +95,8 @@ const wordList = computed(() => {
 
 // 搜索匹配到的章节数量
 const searchResultCount = computed(() => {
-  if (!keyword.value.trim()) return 0
+  if (!keyword.value.trim())
+    return 0
   return Object.keys(wordList.value).length
 })
 
@@ -224,23 +257,29 @@ function scrollToChapter(chapterKey) {
 
 <template>
   <div class="px-4 pt-6 2xl:px-0">
-  <div class="mb-4 flex items-center gap-2">
-    <div class="relative w-80">
-      <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
-        <svg class="h-4 w-4 text-gray-500 dark:text-gray-400" aria-hidden="true"
-          xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
-          <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-            d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z" />
-        </svg>
+    <div class="mb-4 flex items-center gap-2">
+      <div class="relative w-80">
+        <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+          <svg
+            class="h-4 w-4 text-gray-500 dark:text-gray-400" aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+          >
+            <path
+              stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"
+            />
+          </svg>
+        </div>
+        <input
+          v-model="keyword" type="search"
+          class="block w-full border border-gray-300 rounded-lg bg-gray-50 p-2.5 pl-10 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400"
+          placeholder="搜索单词、词义、例句..."
+        >
       </div>
-      <input v-model="keyword" type="search"
-        class="block w-full border border-gray-300 rounded-lg bg-gray-50 p-2.5 pl-10 text-sm text-gray-900 dark:border-gray-600 focus:border-blue-500 dark:bg-gray-700 dark:text-white focus:ring-blue-500 dark:focus:border-blue-500 dark:focus:ring-blue-500 dark:placeholder-gray-400"
-        placeholder="搜索单词、词义、例句...">
+      <span v-if="keyword.trim()" class="text-sm text-gray-500 dark:text-gray-400">
+        命中 {{ searchResultCount }} 个章节
+      </span>
     </div>
-    <span v-if="keyword.trim()" class="text-sm text-gray-500 dark:text-gray-400">
-      命中 {{ searchResultCount }} 个章节
-    </span>
-  </div>
     <div class="border border-gray-200 rounded-lg bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800 sm:p-6">
       <!-- Card header -->
       <div class="items-center justify-between lg:flex">
@@ -384,8 +423,8 @@ function scrollToChapter(chapterKey) {
 
                           <template v-if="isTrainingModel">
                             <i
-                              :class="`${item.showSource ? 'i-ph-eye-slash-bold' : 'i-ph-eye-bold'} inline-block cursor-pointer ml-4`"
-                              title="显示原词" @click="item.showSource = !item.showSource"
+                              :class="`${showSourceMap[item.id] ? 'i-ph-eye-slash-bold' : 'i-ph-eye-bold'} inline-block cursor-pointer ml-4`"
+                              title="显示原词" @click="showSourceMap[item.id] = !showSourceMap[item.id]"
                             />
                             <input
                               :id="item.id" autocomplete="off" :class="getInputStyleClass(item)"
@@ -397,7 +436,7 @@ function scrollToChapter(chapterKey) {
                           </template>
                         </td>
                         <td class="group relative whitespace-nowrap p-4">
-                          <div v-if="!isTrainingModel || item.showSource || (isTrainingModel && isOnlyShowErrors && item.spellError) || isShowSource">
+                          <div v-if="!isTrainingModel || showSourceMap[item.id] || (isTrainingModel && isOnlyShowErrors && item.spellError) || isShowSource">
                             <p v-for="w in item.word" :key="w">
                               <a
                                 class="hover:underline" :title="`在剑桥词典中查询 ${w}`" target="_blank"
@@ -445,6 +484,13 @@ function scrollToChapter(chapterKey) {
           <button
             type="button"
             class="rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+            @click="shuffleNow"
+          >
+            打乱顺序
+          </button>
+          <button
+            type="button"
+            class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
             @click="isFinishTraining = true"
           >
             完成练习
