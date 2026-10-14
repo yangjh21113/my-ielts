@@ -32,6 +32,23 @@ function shuffleNow() {
   shuffleTrigger.value++
 }
 
+// 把一组单词按给定的大小切回多个分组（保持分组数量/颜色条带不动，但单词已被整体打散）
+function chunkWords(allItems, sizes) {
+  const chunks = []
+  let idx = 0
+  for (const size of sizes) {
+    chunks.push(allItems.slice(idx, idx + size))
+    idx += size
+  }
+  return chunks
+}
+
+// 打散当前章节内所有单词，再按原分组大小切回：单词可落到整章任意位置，不再局限于原小词群
+function shuffleChapterWords(chapter) {
+  const sizes = chapter.words.map(g => g.length)
+  return { ...chapter, words: chunkWords(shuffleArray(chapter.words.flat()), sizes) }
+}
+
 const trainingStats = ref('')
 const keyword = ref('')
 const chapters = Object.keys(vocabulary)
@@ -57,10 +74,12 @@ const wordList = computed(() => {
     if (!shouldShuffle)
       return targetChapters
 
-    // 乱序态：对每个章节的每个分组内单词顺序随机打乱，保留章节/分组结构与计数
+    // 乱序态：章节顺序随机 + 每个章节内所有单词整体打散后按原分组大小切回，
+    // 单词可落到整章任意位置，不再只在小词群内活动
     const shuffled = {}
-    for (const [chapterKey, chapter] of Object.entries(targetChapters))
-      shuffled[chapterKey] = { ...chapter, words: chapter.words.map(g => shuffleArray(g)) }
+    const chapterKeys = shuffleArray(Object.keys(targetChapters))
+    for (const chapterKey of chapterKeys)
+      shuffled[chapterKey] = shuffleChapterWords(targetChapters[chapterKey])
     return shuffled
   }
 
@@ -79,12 +98,13 @@ const wordList = computed(() => {
         return wordMatch || meaningMatch || exampleMatch
       })
       if (filteredItems.length > 0)
-        filteredGroups.push(shouldShuffle ? shuffleArray(filteredItems) : filteredItems)
+        filteredGroups.push(filteredItems)
     }
     if (filteredGroups.length > 0) {
+      const sizes = filteredGroups.map(g => g.length)
       result[chapterKey] = {
         ...chapter,
-        words: filteredGroups,
+        words: shouldShuffle ? chunkWords(shuffleArray(filteredGroups.flat()), sizes) : filteredGroups,
         groupCount: filteredGroups.length,
         wordCount: filteredGroups.reduce((sum, g) => sum + g.length, 0),
       }
@@ -196,8 +216,11 @@ function onInputKeydown(e) {
   const { key, target } = e
   // console.log(key, target.id)
   if (key === 'Enter') {
-    // 切换到下一个 input
-    document.getElementById((Number(target.id) + 1).toString())?.focus()
+    // 按当前 DOM 顺序切换到下一个可见的练习输入框（乱序后不能再用 id 加 1，那还是原始顺序）
+    const inputs = [...document.querySelectorAll('input.word-input')].filter(el => el.offsetParent !== null)
+    const next = inputs[inputs.indexOf(target) + 1]
+    if (next)
+      next.focus()
   }
 }
 
@@ -427,7 +450,7 @@ function scrollToChapter(chapterKey) {
                               title="显示原词" @click="showSourceMap[item.id] = !showSourceMap[item.id]"
                             />
                             <input
-                              :id="item.id" autocomplete="off" :class="getInputStyleClass(item)"
+                              :id="item.id" autocomplete="off" class="word-input" :class="getInputStyleClass(item)"
                               type="text"
                               @focusout="onInputFocusOut($event, item)"
                               @focusin="onInputFocusIn($event, `vocabulary/audio/${chapterKey}/${item.word[0]}.mp3`)"
