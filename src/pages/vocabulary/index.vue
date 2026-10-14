@@ -489,10 +489,10 @@ function scrollToChapter(chapterKey) {
                     <th class="p-4 text-left text-xs font-medium tracking-wider text-gray-500 dark:text-white">
                       词义
                     </th>
-                    <th class="p-4 text-left text-xs font-medium tracking-wider text-gray-500 dark:text-white">
+                    <th v-if="!isSentenceModel" class="p-4 text-left text-xs font-medium tracking-wider text-gray-500 dark:text-white">
                       例句
                     </th>
-                    <th class="p-4 text-left text-xs font-medium tracking-wider text-gray-500 dark:text-white">
+                    <th v-if="!isSentenceModel" class="p-4 text-left text-xs font-medium tracking-wider text-gray-500 dark:text-white">
                       拓展
                     </th>
                   </tr>
@@ -501,7 +501,7 @@ function scrollToChapter(chapterKey) {
                   <template v-for="(chapter, chapterKey) in wordList" :key="chapterKey">
                     <tr :id="`chapter_${chapterKey}`" class="bg-hex-f3f3f3">
                       <td
-                        colspan="8"
+                        :colspan="isSentenceModel ? 6 : 8"
                         class="px-4 py-6 text-sm font-normal text-gray-900 dark:bg-gray-500 dark:text-white"
                       >
                         <div class="flex flex-row">
@@ -540,7 +540,7 @@ function scrollToChapter(chapterKey) {
                         </td>
                         <td class="whitespace-nowrap">
                           <i
-                            class="i-ph-speaker-simple-high-bold inline-block cursor-pointer""
+                            class="i-ph-speaker-simple-high-bold inline-block cursor-pointer"
                             @click="play(`vocabulary/audio/${chapterKey}/${item.word[0]}.mp3`)"
                           />
 
@@ -597,10 +597,10 @@ function scrollToChapter(chapterKey) {
                         <td class="p-4">
                           {{ isShowMeaning ? item.meaning : '' }}
                         </td>
-                        <td class="p-4">
+                        <td v-if="!isSentenceModel" class="p-4">
                           {{ isPracticeModel ? '' : item.example }}
                         </td>
-                        <td class="p-4">
+                        <td v-if="!isSentenceModel" class="p-4">
                           {{ isPracticeModel ? '' : item.extra }}
                         </td>
                       </tr>
