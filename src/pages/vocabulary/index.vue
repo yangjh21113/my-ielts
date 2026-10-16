@@ -9,6 +9,7 @@ const isSentenceModel = ref(false)
 const isShowMeaning = ref(true)
 const isAutoPlayWordAudio = ref(true)
 const isOnlyShowErrors = ref(false)
+const isOnlyShowCompleted = ref(false)
 const isFinishTraining = ref(false)
 const isShowSource = ref(false)
 
@@ -148,6 +149,7 @@ watch(category, (newVal, oldVal) => {
 function resetTrainingInputs() {
   isFinishTraining.value = false
   isOnlyShowErrors.value = false
+  isOnlyShowCompleted.value = false
   for (const el of document.querySelectorAll('.word-input'))
     el.value = ''
   for (const chapter of Object.values(vocabulary)) {
@@ -341,6 +343,29 @@ function getSentenceStyleClass(item) {
   return cls.normal
 }
 
+function toggleOnlyCompleted() {
+  isOnlyShowCompleted.value = !isOnlyShowCompleted.value
+  if (isOnlyShowCompleted.value)
+    isOnlyShowErrors.value = false
+}
+
+// 是否显示某一行：练习模式下按「仅展示错词 / 仅展示已完成」过滤，非练习模式全部显示
+function isRowVisible(item) {
+  if (!isPracticeModel.value)
+    return true
+  if (isOnlyShowErrors.value)
+    return item.spellError
+  if (isOnlyShowCompleted.value)
+    return !!item.spellValue
+  return true
+}
+
+function toggleOnlyErrors() {
+  isOnlyShowErrors.value = !isOnlyShowErrors.value
+  if (isOnlyShowErrors.value)
+    isOnlyShowCompleted.value = false
+}
+
 function copyAllError() {
   const errorWords = []
   for (const chapter of Object.values(wordList.value)) {
@@ -528,7 +553,7 @@ function scrollToChapter(chapterKey) {
                     <template v-for="(wordGroup, i) of chapter.words" :key="wordGroup.label">
                       <tr
                         v-for="item of wordGroup"
-                        v-show="(isPracticeModel && (isOnlyShowErrors ? item.spellError : true)) || !isPracticeModel" :id="`tr_${item.id}`"
+                        v-show="isRowVisible(item)" :id="`tr_${item.id}`"
                         :key="item.id"
                         :class="{ 'bg-gray-50 dark:bg-gray-700': item.id % 2 === 0, [`group-color-${i % 15}`]: true }" class="text-sm text-gray-900 dark:text-white"
                       >
@@ -637,9 +662,16 @@ function scrollToChapter(chapterKey) {
           <button
             type="button"
             class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
-            @click="isOnlyShowErrors = !isOnlyShowErrors"
+            @click="toggleOnlyErrors"
           >
             {{ isOnlyShowErrors ? '展示所有' : '仅展示错词' }}
+          </button>
+          <button
+            type="button"
+            class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+            @click="toggleOnlyCompleted"
+          >
+            {{ isOnlyShowCompleted ? '展示所有' : '仅展示已完成' }}
           </button>
           <button
             type="button"
