@@ -415,9 +415,13 @@ function scrollToChapter(chapterKey) {
         命中 {{ searchResultCount }} 个章节
       </span>
     </div>
-    <div class="border border-gray-200 rounded-lg bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800 sm:p-6">
+    <div
+      class="border border-gray-200 rounded-lg bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800 sm:p-6"
+      :class="isPracticeModel ? 'flex flex-col' : ''"
+      :style="isPracticeModel ? 'height: calc(100vh - 6rem)' : ''"
+    >
       <!-- Card header -->
-      <div class="items-center justify-between lg:flex">
+      <div class="shrink-0 items-center justify-between lg:flex">
         <div class="mb-4 lg:mb-0">
           <h3 class="mb-2 text-xl font-bold text-gray-900 dark:text-white">
             雅思词汇真经
@@ -489,12 +493,12 @@ function scrollToChapter(chapterKey) {
         </div>
       </div>
       <!-- Table -->
-      <div class="mt-6 flex flex-col">
-        <div class="overflow-x-auto rounded-lg">
+      <div class="mt-6 flex flex-col" :class="isPracticeModel ? 'min-h-0 flex-1' : ''">
+        <div class="overflow-x-auto rounded-lg" :class="isPracticeModel ? 'min-h-0 flex-1 overflow-y-auto' : ''">
           <div class="inline-block min-w-full align-middle">
             <div class="overflow-hidden shadow sm:rounded-lg">
               <table class="min-w-full divide-y divide-gray-200 dark:divide-gray-600">
-                <thead class="bg-gray-50 dark:bg-gray-700">
+                <thead class="bg-gray-50 dark:bg-gray-700" :class="isPracticeModel ? 'sticky top-0 z-10' : ''">
                   <tr>
                     <th class="p-4 text-left text-xs font-medium tracking-wider text-gray-500 dark:text-white">
                       序号
@@ -638,7 +642,7 @@ function scrollToChapter(chapterKey) {
         </div>
       </div>
       <!-- Card Footer -->
-      <div class="flex items-center justify-between pt-3 sm:pt-6">
+      <div class="flex shrink-0 items-center justify-between pt-3 sm:pt-6">
         <div>
           <p v-if="isPracticeModel">
             {{ trainingStats }}
