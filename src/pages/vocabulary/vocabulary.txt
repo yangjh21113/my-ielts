@@ -13,10 +13,10 @@ core|n.|中心；核心；地核|He is the core of the working group
 crust|n.|地壳；外壳|The crust on the snow was thick enough for us to walk on it
 mantle|n./v.|地幔；斗篷；披风；覆盖|Parents often use mantles for their babies to keep warm
 ---
-longitude|n.|经度|The captain determine the latitude and longitude of his ship
+longitude|n.|经度|The captain determines the latitude and longitude of his ship
 latitude|n.|纬度|Our position is 40 degrees north latitude
 horizon|n.|地平线；[~s]眼界；见识|I could see a ship on the horizon|horizontal adj. 水平的。broaden sb.'s horizons 开阔眼界
-altitude|n.|海拔；高度|We're currently flying at an altitude of 8,000 meters
+altitude|n.|海拔；高度|We're currently flying at an altitude of 8,000 metres
 ---
 disaster|n.|灾难|There was a great flood disaster in East China|a disaster film/movie 灾难片
 mishap|n.|小灾难|A mishap prevented him from attending the routine company meeting
@@ -37,7 +37,7 @@ ore|n.|矿石；矿|This mountain area is rich in iron ore
 mineral|n.|矿物；矿物质；矿场|China is rich in mineral resources
 ---
 marble|n.|大理石|They used marble to build the steps
-quartz|n.|石英|Have you bought the quartz clock?
+quartz|n.|石英|Have you bought the quartz clock
 granite|n.|花岗岩|His grave is made of granite|bit on granite 白费力气；徒劳无功
 ---
 gust|n.|一整狂风；（情感的）迸发|A gust of wind blew the leaves off the trees
@@ -49,18 +49,18 @@ hurricane|n.|飓风；暴风|The hurricane flung their motorboat upon the rocks
 tornado|n.|龙卷风|When a tornado touches the ground, it does a lot of damage
 typhoon|n.|台风|The typhoon is gathering strength
 ---
-volcano|n.|火山|The valcano erupted and two small towns were buried under meters of hot ash, mud and bits of molten rock
+volcano|n.|火山|The volcano erupted and two small towns were buried under metres of hot ash, mud and bits of molten rock
 erupt|v.|爆发；喷发；（斑疹等）突然出现|Hot lava erupted from the crust
 magma|n.|岩浆|Some types of minerals are made when magma cools and solidifies
 thermodynamic|adj.|热力的；热力学的|His theory violates current thermodynamic laws
 ---
-smog|n.|烟雾；雾霾|The smog was so bad that school children were adviced to stay indoors
+smog|n.|烟雾；雾霾|The smog was so bad that school children were advised to stay indoors
 fume|n./v.|（难闻有害的）烟，气体；发怒，愤怒|Petrol fumes from cars are poisoning the atmosphere
-mist|n.|薄雾；水汽；使视线模糊的东西|She could hardly recognize her son from her mist of tears
+mist|n.|薄雾；水汽；使视线模糊的东西|She could hardly recognise her son through a mist of tears
 ---
 tsunami|n.|海啸|A terrible tsunami followed the earthquake
 drought|n.|干旱；旱灾|Many areas in Africa have suffered severe drought this year
-flooding|n.|洪水泛滥|Since the flooding began last month, seventeen people have died state wide
+flooding|n.|洪水泛滥|Since the flooding began last month, 16 people have died statewide
 torrent|n.|激流；洪流|A torrent of water poured down the mountain
 ---
 earthquake|n.|地震|Several countries in Eastern Europe are counting the losses caused by yesterday's earthquake
@@ -79,7 +79,7 @@ swamp|n.|沼泽；湿地|In the swamp we were beset by mosquitoes
 delta|n.|三角洲|The Nile Delta used to be a fertile land
 plain|n./adj.|平原；简朴的；明白的|Once there were seventy million buffalo roaming in the great plains
 plateau|n.|高原|The atmosphere is thin on the plateau
-oasis|n.|绿洲；宜人之地|Oasis symbolizes a hope in desert areas
+oasis|n.|绿洲；宜人之地|Oasis symbolises a hope in desert areas
 ---
 globe|n.|球体；地球仪|There are people in almost every habitable part of this globe
 hemisphere|n.|半球|In the northern hemisphere, you can hardly see the Magellanic Clouds
@@ -94,7 +94,7 @@ axis|n.|轴；轴线|The earth's axis is the line between the North and the Sout
 deteriorate|v.|恶化；变坏|Relations between the two countries have deteriorated sharply in recent weeks
 aggravate|v.|加重；加剧；使恶化|Grief aggravated her illness
 degrade|v.|降解；降低...身份；使恶化；使退化|A dishonest action like that will degrade you
-upgrade|v.|使升级；提高；改善|The anti-virus software should often be upgraded
+upgrade|v.|使升级；提高；改善|The antivirus software should often be upgraded
 erode|v.|侵蚀；腐蚀|The waves erode the rocks on the shore|erosion n. 侵蚀；腐蚀
 ---
 Mediterranean|adj./n.|地中海的；地中海地区的；地中海；地中海地区|This dish is a cross between Asian and Mediterranean food
