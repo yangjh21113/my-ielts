@@ -138,7 +138,7 @@ climate|n.|气候；风气，思潮，环境|The current political climate in th
 weather|n.|天气，气象|In warm weather, you should wear clothing that is cool and comfortable
 meteorology|n.|气象学|Nowadays few people like to study meteorology
 ---
-mild|adj.|温和的；不严重的|The weather is mild today. It is neither hot nor cold
+mild|adj.|温和的；不严重的|The weather is mild today; It is neither hot nor cold
 heating|n.|供暖；暖气装置|The workers are installing a heating system
 moderate|adj./v.|适度的；温和的；中等的/使缓和|The wind was strong all day, but it moderated in the evening|a moderate climate 温和的气候
 warm|adj./v.|温暖的/（使）变暖|The blood of a warm-blooded animal remains around the same temperature both on warm and cold days
@@ -184,7 +184,7 @@ range|n.|山脉；范围|A range of hills rose on our left|in the range of 在..
 ridge|n./v.|山脊；山脉/使隆起|The sky above the ridges of the mountains brightened
 slope|v./n.|倾斜；有坡度；山坡；斜坡|He ran up the slope to the top of the hill
 valley|n.|山谷；溪谷|The valley was hidden from view in the mist
-hillside|n.|小山的山腰；山坡|The path steepened as they climed the hillside
+hillside|n.|小山的山腰；山坡|The path steepened as they climbed the hillside
 overlook|v.|远眺；俯瞰；未注意到|The house on the hill overlooks the village|be easily overlook 容易被忽略的
 ---
 southern|adj.|南部的；南方的|Only in the southern part of Taiwan have I seen such scenery
@@ -199,11 +199,11 @@ oriental|adj.|东方的（尤其指中日）|She has studied the cultures of ori
 inevitable|adj.|必然的；不可避免的|Such a difficult operation may not succeed, but it's an inevitable gamble|evitable adj. 可避免的
 irreversible|adj.|不可逆转的；不可挽回的|He suffered irreversible brain damage in the incident
 irregularly|adv.|不规则地；不合常规地|The patient is breathing irregularly
-inappropriate|adj.|不合适的|our bright red coat would be quite inappropriate for a funeral
+inappropriate|adj.|不合适的|Your bright red coat would be quite inappropriate for a funeral
 abnormal|adj.|不正常的；反常的；变态的|El Nino will result in the abnormal weather
 ---
 sediment|n.|沉积物；沉淀物|The sediment of coffee will settle
-silt|n./v.|淤泥；泥沙；使淤塞|River sediments gradually silted up the harbor
+silt|n./v.|淤泥；泥沙；使淤塞|River sediments gradually silted up the harbour
 muddy|adj.|泥泞的；浑浊的|We left the car and struck out along the muddy track
 clay|n.|黏土；陶土|Bricks and dishes are made from various kinds of clay
 dirt|n.|污垢；灰尘；泥土|The children were outside, playing happily in the dirt
@@ -213,7 +213,7 @@ suburb|n.|郊区；郊外；近郊|They proposed setting up a school in the subu
 outskirts|n.|郊区；市郊|We live on the outskirts of the city
 ---
 remote|adj.|遥远的；偏僻的；疏远的|She came from a remote village|a remote control 遥控器
-desolate|adj.|荒凉的|So how should they escape from these desolate canyons?
+desolate|adj.|荒凉的|So how should they escape from these desolate canyons
 distant|adj.|疏远的；遥远的|It snows all year around in that distant little village|the distant past 遥远的过去
 adjacent|adj.|邻近的；毗连的|We stayed in adjacent rooms|adjacent to 与...毗连的
 ---
@@ -233,7 +233,7 @@ crack|v./n.|破裂；发出爆裂声/裂缝；缝隙|The door opened just a crac
 gap|n.|缺口；裂缝；差距；空白|There are wide gaps in my knowledge of history
 ---
 splendid|adj.|极好的；壮观的|You're all doing a splendid job; keep up the good work|a splendid chance极好的机会
-grand|adj.|宏大的；豪华的；宏伟的；极好的|He was born in the purple and was brougt up in the grand palace|be born in the purple 出生在皇室家庭；出生显贵
+grand|adj.|宏大的；豪华的；宏伟的；极好的|He was born in the purple and was brought up in the grand palace|be born in the purple 出生在皇室家庭；出生显贵
 magnificent|adj.|壮丽的；宏伟的；令人印象深刻的|The king lived in this magnificent palace
 ---
 super|adj.|极好的；特级的|I've discoverd a super restaurant near here
@@ -245,15 +245,15 @@ desert|n./v.|/ˈdez.ət/ 沙漠/ /dɪˈzɜːt/遗弃|The baby's mother deserted 
 deforest|v.|毁掉...森林|The land is severely eroded as a result of widespread deforesting and intensive farming|deforestation n. 毁林，滥伐森林
 ---
 barren|adj.|贫瘠的；荒芜的；不结果实的|That remote barren land has blossomed into rich granaries|granary n. 谷仓；粮仓
-fertile|adj.|富饶的；肥沃的|There's enough to ransform barrel coral atolls into fertile groves
+fertile|adj.|富饶的；肥沃的|There's enough to transform barren coral atolls into fertile groves
 fertilise/fertilize|v.| 施肥于|I fertilized the lawn and pulled out the weeds|lawn n. 草坪；weed n. 杂草
 ---
 solar|adj.|太阳的；日光的|This toy is operated by solar energy
-lunar|adj.|月亮的；月球的|All traditional Chinese festivals are lunar callendar festivals
+lunar|adj.|月亮的；月球的|All traditional Chinese festivals are lunar calendar festivals
 calendar|n.|日历；历法|The Islamic calendar has fewer days than the Gregorian calendar
 ---
 sunrise|n.|日出|The beauty of the sunrise is beyond description
-sunset|n.|日落|By sunset, we had covered 30 miles
+sunset|n.|日落|By sunset we had covered thirty miles
 eclipse|n.|日食；月食；黯然失色|It will take about an hour to reach full eclipse stage
 ---
 dusk|n.|黄昏|The street lights go on at dusk|dawn n. 黎明；拂晓
@@ -277,7 +277,7 @@ dew|n.|露水|Dew dripped from the leaves
 ---
 pour|v.|倾泻；倒；倾盆而下|Tears poured from her eyes
 drain|v./n.|排空；流出；耗竭|They drained the swamp and turn it into fertile land
-drip|v.|滴出（液体）；滴下|Be careful. Your paintbrush is dripping
+drip|v.|滴出（液体）；滴下|Be careful! Your paintbrush is dripping
 drown|v.|淹死；浸泡|She attempted to drown herself in the river
 ---
 blow|v./n.|吹；打击；挫折|Now, Peter, make a wish and blow out the candles
