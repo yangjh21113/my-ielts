@@ -1,6 +1,7 @@
 <!-- eslint-disable eslint-comments/no-unlimited-disable -->
 <script setup generic="T extends any, O extends any">
 import vocabulary from './vocabulary'
+import { isImmersive } from '~/composables/immersive'
 
 const CHAPTER_KEY = 'vocabulary_chapter'
 
@@ -12,6 +13,8 @@ const isOnlyShowErrors = ref(false)
 const isOnlyShowCompleted = ref(false)
 const isFinishTraining = ref(false)
 const isShowSource = ref(false)
+// 沉浸模式：共享全局状态（同时隐藏全局导航/页头/页脚）
+const isImmersiveModel = isImmersive
 
 // 是否处于练习模式（单词或句子），两个开关互斥，但模板里统一按「练习中」处理
 const isPracticeModel = computed(() => isTrainingModel.value || isSentenceModel.value)
@@ -150,6 +153,7 @@ function resetTrainingInputs() {
   isFinishTraining.value = false
   isOnlyShowErrors.value = false
   isOnlyShowCompleted.value = false
+  isImmersiveModel.value = false
   for (const el of document.querySelectorAll('.word-input'))
     el.value = ''
   for (const chapter of Object.values(vocabulary)) {
@@ -366,6 +370,10 @@ function toggleOnlyErrors() {
     isOnlyShowCompleted.value = false
 }
 
+function toggleImmersive() {
+  isImmersiveModel.value = !isImmersiveModel.value
+}
+
 function copyAllError() {
   const errorWords = []
   for (const chapter of Object.values(wordList.value)) {
@@ -392,7 +400,7 @@ function scrollToChapter(chapterKey) {
 
 <template>
   <div class="px-4 pt-6 2xl:px-0">
-    <div class="mb-4 flex items-center gap-2">
+    <div v-if="!isImmersiveModel" class="mb-4 flex items-center gap-2">
       <div class="relative w-80">
         <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
           <svg
@@ -418,10 +426,10 @@ function scrollToChapter(chapterKey) {
     <div
       class="border border-gray-200 rounded-lg bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800 sm:p-6"
       :class="isPracticeModel ? 'flex flex-col' : ''"
-      :style="isPracticeModel ? 'height: calc(100vh - 6rem)' : ''"
+      :style="isPracticeModel ? (isImmersiveModel ? 'height: calc(100vh - 2rem)' : 'height: calc(100vh - 6rem)') : ''"
     >
       <!-- Card header -->
-      <div class="shrink-0 items-center justify-between lg:flex">
+      <div v-if="!isImmersiveModel" class="shrink-0 items-center justify-between lg:flex">
         <div class="mb-4 lg:mb-0">
           <h3 class="mb-2 text-xl font-bold text-gray-900 dark:text-white">
             雅思词汇真经
@@ -498,7 +506,7 @@ function scrollToChapter(chapterKey) {
           <div class="inline-block min-w-full align-middle">
             <div class="overflow-hidden shadow sm:rounded-lg">
               <table class="min-w-full divide-y divide-gray-200 dark:divide-gray-600">
-                <thead class="bg-gray-50 dark:bg-gray-700" :class="isPracticeModel ? 'sticky top-0 z-10' : ''">
+                <thead v-if="!isImmersiveModel" class="bg-gray-50 dark:bg-gray-700" :class="isPracticeModel ? 'sticky top-0 z-10' : ''">
                   <tr>
                     <th class="p-4 text-left text-xs font-medium tracking-wider text-gray-500 dark:text-white">
                       序号
@@ -528,7 +536,7 @@ function scrollToChapter(chapterKey) {
                 </thead>
                 <tbody class="bg-white dark:bg-gray-800">
                   <template v-for="(chapter, chapterKey) in wordList" :key="chapterKey">
-                    <tr :id="`chapter_${chapterKey}`" class="bg-hex-f3f3f3">
+                    <tr v-if="!isImmersiveModel" :id="`chapter_${chapterKey}`" class="bg-hex-f3f3f3">
                       <td
                         :colspan="isSentenceModel ? 6 : 8"
                         class="px-4 py-6 text-sm font-normal text-gray-900 dark:bg-gray-500 dark:text-white"
@@ -643,7 +651,7 @@ function scrollToChapter(chapterKey) {
       </div>
       <!-- Card Footer -->
       <div class="flex shrink-0 items-center justify-between pt-3 sm:pt-6">
-        <div>
+        <div v-if="!isImmersiveModel">
           <p v-if="isPracticeModel">
             {{ trainingStats }}
           </p>
@@ -651,39 +659,49 @@ function scrollToChapter(chapterKey) {
         <div v-if="isPracticeModel" class="flex-shrink-0">
           <button
             type="button"
-            class="rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
-            @click="shuffleNow"
+            class="ml-2 rounded-lg px-5 py-2.5 text-sm font-medium focus:outline-none focus:ring-4"
+            :class="isImmersiveModel ? 'bg-gray-600 text-white hover:bg-gray-700 focus:ring-gray-300' : 'bg-blue-700 text-white dark:bg-blue-600 hover:bg-blue-800 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800'"
+            @click="toggleImmersive"
           >
-            打乱顺序
+            {{ isImmersiveModel ? '退出沉浸' : '沉浸模式' }}
           </button>
-          <button
-            type="button"
-            class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
-            @click="isFinishTraining = true"
-          >
-            完成练习
-          </button>
-          <button
-            type="button"
-            class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
-            @click="toggleOnlyErrors"
-          >
-            {{ isOnlyShowErrors ? '展示所有' : '仅展示错词' }}
-          </button>
-          <button
-            type="button"
-            class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
-            @click="toggleOnlyCompleted"
-          >
-            {{ isOnlyShowCompleted ? '展示所有' : '仅展示已完成' }}
-          </button>
-          <button
-            type="button"
-            class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
-            @click="copyAllError"
-          >
-            拷贝错词
-          </button>
+          <template v-if="!isImmersiveModel">
+            <button
+              type="button"
+              class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+              @click="shuffleNow"
+            >
+              打乱顺序
+            </button>
+            <button
+              type="button"
+              class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+              @click="isFinishTraining = true"
+            >
+              完成练习
+            </button>
+            <button
+              type="button"
+              class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+              @click="toggleOnlyErrors"
+            >
+              {{ isOnlyShowErrors ? '展示所有' : '仅展示错词' }}
+            </button>
+            <button
+              type="button"
+              class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+              @click="toggleOnlyCompleted"
+            >
+              {{ isOnlyShowCompleted ? '展示所有' : '仅展示已完成' }}
+            </button>
+            <button
+              type="button"
+              class="ml-2 rounded-lg bg-blue-700 px-5 py-2.5 text-sm font-medium text-white dark:bg-blue-600 hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
+              @click="copyAllError"
+            >
+              拷贝错词
+            </button>
+          </template>
         </div>
       </div>
     </div>
