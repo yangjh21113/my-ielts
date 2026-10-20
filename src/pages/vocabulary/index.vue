@@ -399,8 +399,8 @@ function scrollToChapter(chapterKey) {
 </script>
 
 <template>
-  <div class="px-4 pt-6 2xl:px-0">
-    <div v-if="!isImmersiveModel" class="mb-4 flex items-center gap-2">
+  <div class="px-4 pt-2 2xl:px-0 flex flex-col overflow-hidden h-full">
+    <div v-if="!isImmersiveModel" class="mb-2 flex items-center gap-2">
       <div class="relative w-80">
         <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
           <svg
@@ -424,17 +424,15 @@ function scrollToChapter(chapterKey) {
       </span>
     </div>
     <div
-      class="border border-gray-200 rounded-lg bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800 sm:p-6"
-      :class="isPracticeModel ? 'flex flex-col' : ''"
-      :style="isPracticeModel ? (isImmersiveModel ? 'height: calc(100vh - 2rem)' : 'height: calc(100vh - 6rem)') : ''"
+      class="border border-gray-200 rounded-lg bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800 sm:p-6 flex flex-col overflow-hidden"
     >
       <!-- Card header -->
       <div v-if="!isImmersiveModel" class="shrink-0 items-center justify-between lg:flex">
         <div class="mb-4 lg:mb-0">
-          <h3 class="mb-2 text-xl font-bold text-gray-900 dark:text-white">
+          <h3 class="text-xl font-bold text-gray-900 dark:text-white">
             雅思词汇真经
           </h3>
-          <span class="text-base font-normal text-gray-500 dark:text-gray-400">涵盖雅思必备核心词，逻辑词群记忆法</span>
+          <!-- <span class="text-base font-normal text-gray-500 dark:text-gray-400">涵盖雅思必备核心词，逻辑词群记忆法</span> -->
         </div>
         <div class="items-center sm:flex">
           <div class="flex items-center">
@@ -501,7 +499,7 @@ function scrollToChapter(chapterKey) {
         </div>
       </div>
       <!-- Table -->
-      <div class="mt-6 flex flex-col" :class="isPracticeModel ? 'min-h-0 flex-1' : ''">
+      <div class="mt-2 flex flex-col flex-grow overflow-hidden" :class="isPracticeModel ? 'min-h-0 flex-1' : ''">
         <div class="overflow-x-auto rounded-lg" :class="isPracticeModel ? 'min-h-0 flex-1 overflow-y-auto' : ''">
           <div class="inline-block min-w-full align-middle">
             <div class="overflow-hidden shadow sm:rounded-lg">
@@ -539,7 +537,7 @@ function scrollToChapter(chapterKey) {
                     <tr v-if="!isImmersiveModel" :id="`chapter_${chapterKey}`" class="bg-hex-f3f3f3">
                       <td
                         :colspan="isSentenceModel ? 6 : 8"
-                        class="px-4 py-6 text-sm font-normal text-gray-900 dark:bg-gray-500 dark:text-white"
+                        class="px-4 py-2 text-sm font-normal text-gray-900 dark:bg-gray-500 dark:text-white"
                       >
                         <div class="flex flex-row">
                           <div class="flex flex-1 items-center">
