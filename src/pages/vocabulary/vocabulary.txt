@@ -158,7 +158,7 @@ thaw|v./n.|解冻；融解；融化/解冻时期|The sun thawed the ice and melt
 ---
 chill|v./n.|使变冷；使恐惧/寒冷；害怕|The bad news cast a chill over the whole family|chilly adj./寒冷的；chill enthusiasm 使热情冷却
 freeze|v./n.|结冰；霜冻；严寒期|The weatherman predicted a freeze for tonight
-frigid|adj.|寒冷的|Hohhot(呼和浩特) is a frigid city in winter|the frigid zones 寒带
+frigid|adj.|寒冷的|Hohhot is a frigid city in winter|the frigid zones 寒带
 tremble|v./n.|战栗；颤抖|There was a tremble in her voice
 shiver|v.|颤抖；哆嗦；发抖|She shivered because she was worried and afraid|shiver with cold 冻的发抖
 ---
@@ -310,12 +310,12 @@ petroleum|n.|石油|Petroleum is an important natural resource|petrology n. 岩�
 植物研究
 +++
 photosynthesis|n.|光合作用|The algae capture the sun's energy by photosynthesis and store it in organic molecules
-respire|v.|呼吸|Plants respire in the same way as animals, taking in oxygen and giveing out carbon dioxide|相比于 breathe 更正式，但是 breath 更常用
+respire|v.|呼吸|Plants respire in the same way as animals, taking in oxygen and giving out carbon dioxide|相比于 breathe 更正式，但是 breath 更常用
 dioxide|n.|二氧化物|Plants can absorb carbon dioxide and release oxygen
 ---
 vegetation|n.|植物；草木|There is not much vegetation in deserts|vegetable n. 蔬菜 vegetarian n. 素食者
-herb|n.|药草；香草|There is herb garden behind the house
-perennial|n./adj.|多年生植物；长期的；持久的|These perennials should be planted where they can naturalize
+herb|n.|药草；香草|There is a herb garden behind the house
+perennial|n./adj.|多年生植物；长期的；持久的|These perennials should be planted where they can naturalise
 ---
 botany|n.|植物学|He was involved in the structural botany
 ecology|n.|生态学；生态|I am interested in the ecology of desert
@@ -329,7 +329,7 @@ genetics|n.|遗传学|In genetics, genes were formerly called factors|gene n. �
 mutation|n.|突变；变异|The mutations in plants caused by radiation have been found in experiments
 variation|n.|变种；变异|Variation among dogs is limited to the possible permutations of their genes|vary v. 变化
 diversity|n.|多样性|This place used to a flourishing forest with regional diversity
-hybridisation/hybridization|n.|杂交|Somatic cell hybridization is a very useful technique|hybrid car 混合动力车；somatic cell 体细胞
+hybridisation/hybridization|n.|杂交|Somatic cell hybridisation is a very useful technique|hybrid car 混合动力车；somatic cell 体细胞
 classify|v.|分类|Librarians spend a lot of time classifying books|classified adj. 机密的；秘密的
 ---
 reproduce|v.|繁殖|When they can't reproduce, cancerous cells die off, instead of becoming dangerous
@@ -341,7 +341,7 @@ cultivate|v.|耕作；培养|The farmer is cultivating his land|cultivate the ha
 sow|v.|播种|These seeds should be sown in April
 harvest|v./n.|收割；收获；收成|A good summer harvest is not easy to come by|at the harvest；come by 得到，顺便访问
 ---
-pluck|v.|采；摘|The pluck a rose for his lover
+pluck|v.|采；摘|he plucked a rose for his lover
 pick|v.|拾；摘|He picked the watch up from the carpet
 yield|v./n.|产出；屈服；服从；产量；投资收益|This land yields well|yielding adj. 易弯曲的；顺从的。unyielding adj. 坚硬的；不屈不挠的
 rear|v./n.|培养；抚养；饲养；后部|Most farmers in this area rear sheep
@@ -351,14 +351,14 @@ plough/plow|n./v.| 犁；耕|The ground was ploughed/plowed and planted with cor
 spade|n.|铲；锹|He bought a new spade
 rake|n./v.|耙子；耙；搜索|With an ancient rusty rake I went to work|rake up leaves 耙落叶；His is raking it in 他很赚钱
 ---
-stack|n./v.|堆；垛；堆积|I have a stack of homework to do；He placed the books in a neat stack|委婉的拒绝别人：I have stack of things to do. My friend has a stack of money that his is raking it in
-heap|n.|（大而杂乱的）堆|A heap of clothes was lying in the corner
+stack|n./v.|堆；垛；堆积|He placed the books in a neat stack
+heap|n.|（大而杂乱的）堆|A heap of old clothes was lying in the corner
 bundle|n.|捆；包；束|He collected a bundle of sticks
-bunch|n.|一束（花）；一串（钥匙）|I bought a bunch of lilacs 我买了一束丁香花|I'm sorry. I have a bunch of work to do 礼貌的回绝
-vase|n.|瓶；花瓶|This flaw makes the vase less valable
+bunch|n.|一束（花）；一串（钥匙）|I bought a bunch of lilacs|I'm sorry. I have a bunch of work to do 礼貌的回绝
+vase|n.|瓶；花瓶|This flaw makes the vase less valuable
 ---
 sunlight|n.|阳光|The sunlight was reflected by the water
-short-day|adj.|短日照的|Soybean is a typical short-day crop 大豆是典型的短日照作物
+short-day|adj.|短日照的|Soybean is a typical short-day crop
 shade-tolerant|adj.|耐阴的|He highlighted the importance of shade-tolerant plants in gardens
 fungus|n.|真菌|Don't eat that fungus. It might be poisonous.
 mould/mold|n./v.| 霉菌/发霉|The walls were black with mould
@@ -366,7 +366,7 @@ mould/mold|n./v.| 霉菌/发霉|The walls were black with mould
 pollen|n./v.|花粉；给...授粉|Each spring, pollen from nearby plants is blown into the water
 germinate|v.|发芽|Warmth is needed for the seeds to germinate
 seed|n.|种子|The farmers were scattering seeds over the fields|seedling n. 秧苗；幼苗。sow seeds 播种
-burgeon|n./v.|嫩枝；新芽/极速生长；发芽；抽枝|The firm aimed at the burgeoning market for augmented reality games|burgeoning market 新兴市场
+burgeon|n./v.|嫩枝；新芽/极速生长；发芽；抽枝|The firm aimed at the burgeoning market for augmented-reality games|burgeoning market 新兴市场
 bud|n.|芽；苞；蓓蕾|The rose are in bud|break out into bud 发芽。buddy=bud 老兄
 ---
 flower|n./v.|花；开花植物/成熟；繁荣；开花|Cherry trees flower in the early spring
@@ -378,7 +378,7 @@ aromatic|adj.|芳香的|Aromatic plants are often used in cooking
 ripen|v.|使成熟|The sun ripens the corn|ripe adj. 熟的。ripener n. 催熟剂。Is this fruit ripe? 这个果子熟了么？
 fruit|v.|结果实|The apple trees fruited early this year
 wither|v.|（使）枯萎|The grapes withered on the vine|withered adj. 凋谢了的；枯萎的
-decompose|v.|分解；腐烂|You can apply heat to decompose organic compounds 你可以加热来分解有机化合物
+decompose|v.|分解；腐烂|You can apply heat to decompose organic compounds
 ---
 rot|v./n.|使腐烂；使腐坏；腐烂|Rot in the tree trunk caused the tree to fall
 decay|v.|腐烂|The vegetables have begun to decay
@@ -411,15 +411,15 @@ grass|n.|草；草地|The grass was wet with dew
 meadow|n.|草地；牧草|The children ran free across the meadow
 lawn|n.|草地；草坪|My mother asked me to mow the lawn|mow v. 割草
 ---
-olive|n.|橄榄；橄榄树|The olive branch is the emblem of peace. 橄榄枝是和平的象征
+olive|n.|橄榄；橄榄树|The olive branch is the emblem of peace.
 pine|n.|松树；松木|It's a place noted for its pine trees and springs
 vine|n.|葡萄藤|The grapes withered on the vine
 ---
 violet|n.|紫罗兰|The violet is dainty spring flower|dainty adj. 精致的；美味的
 tulip|n.|郁金香|She trimmed the stalks of the tulips before putting them in a vase
-mint|n./v.|薄荷；铸币厂/铸造（硬币）|We sat in the back row, sucking mints 我们坐在后排，嘴里咂着薄荷糖
+mint|n./v.|薄荷；铸币厂/铸造（硬币）|We sat in the back row, sucking mints
 ---
-reef|n.|暗礁|The ship was wrecked on a reef. 这船触礁失事了|wreck v. 失事；毁坏
+reef|n.|暗礁|The ship was wrecked on a reef.|wreck v. 失事；毁坏
 alga|n.|海藻|Some of the algae are edible|algal adj. 海藻的。algae 复数形式
 enzyme|n.|酶|One enzyme can activate a thousand of these chemical reactions in a hour
 catalyst|n.|催化剂；促进因素|A catalyst is a substance which speeds up a chemical reaction|a catalyst for changing 改变...的催化剂
@@ -435,12 +435,12 @@ nutrient|n.|营养物质|The nutrient in the soil acts as a stimulus to growth i
 energy|n.|能源；精力|The majority of the energy we consume comes from fossil fuel energy sources
 ---
 surroundings|n.|环境可与environment互换|The adaptability of the youth to new surroundings is one of they good qualities
-mechanism|n.|机制；构造|Bones and muscles are parts of the mechanism of the body骨骼和肌肉是身体构造的一部分
+mechanism|n.|机制；构造|Bones and muscles are parts of the mechanism of the body
 counterbalance|n./v.|其平衡作用的事物；抵消；对...起平衡作用|Their strength in defense couterbalances our strength in attack
 ---
 protect|v.|保护|We have to do what it takes to protect our parks and protect our planet for generations to come
 preserve|v.|保护；维持；保存|It is the duty of the police to preserve public order
-conservation|n.|（对自然环境的）保护；保存|Some accommodation between conservation and tourism is essential. 对自然环境的保护和旅游业之前的相互协调是至关重要的 —— accommodation 除了有住宿还有和解协调的意思|conversation n. 交谈
+conservation|n.|（对自然环境的）保护；保存|Some accommodation between conservation and tourism is essential.|conversation n. 交谈
 ---
 bush fire|n.|林区大火|The friendly fallow deer were trapped by a bush fire
 extinguish|v.|扑灭（火）；使（想法；感情等）破灭|They tried every means to extinguish the fire
@@ -2400,7 +2400,7 @@ sauce|n.|酱汁|Waiter, may I have some steak sauce, please?
 ketchup|n.|番茄酱|I want to put some ketchup on the hamburger
 ---
 perfume|n.|香味、芳香；香水|The smell of her perfume lingered in the empty house
-ingredient|n.|成分；（烹调的）原料、因素|Chilli (红辣椒) is a crucial ingredient in Sichuan cuisine
+ingredient|n.|成分；（烹调的）原料、因素|Chilli is a crucial ingredient in Sichuan cuisine
 supplement|n./v.|营养补给、补贴/增补、补充|John had to get a job to supplement the family income
 digest|v.|消化、理解、领悟|Mary can't digest fat
 ---
