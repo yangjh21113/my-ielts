@@ -526,7 +526,7 @@ mate|v./n.|交配/配偶|Many animals mate in the spring
 courtship|n.|求偶|They attract females with elaborate courtship rituals
 lay|v.|产；放置；铺设|They lay eggs from the beginning of July to the middle of August
 ---
-hatch|v./n.|孵化|Don't count the chickens before they are hatched 不要过早打如意算盘
+hatch|v./n.|孵化|Don't count the chickens before they are hatched
 brood|n./v.|一窝幼鸟；孵（蛋）|The bird was trying to find food for its brood
 spawn|n./v.|（鱼、蛙的）卵；产卵；引起|Many sea fishes spawn in rivers
 mature|adj./v.|成熟的；成熟|You are a mature man now, you are no longer a boy|immature adj. 不成熟的，未完全发育的
@@ -582,7 +582,7 @@ lamb|n.|羔羊|The little lamb was caught by the wolf|a lost lamb 迷途的羔�
 ---
 cattle|n.|牛|There are many herds of cattle in the meadow
 ox|n.|（阉割的）公牛|The frequent, unresonable whips angered the ox|复数形式 oxen
-bull|n.|公牛|He was a great bull of a man 他以前是个大块头
+bull|n.|公牛|He was a great bull of a man
 buffalo|n.|水牛；野牛|There were lots of buffaloes in North America a hundred years ago
 ---
 horse|n.|马🐴|The horse became frightened and ran away
@@ -622,7 +622,7 @@ crawl|v.|爬；爬行；卑躬屈膝；巴结|Your must not crawl into the favor
 ---
 habitat|n.|栖息地|The Arctic region is the habitat of the polar bear
 nest|n.|巢；窝；穴|The male hunts for food while his mate guards the nest
-hive|n./v.|蜂房；繁忙的场所；（使）入蜂箱；（像蜜蜂般）密集群居|This marketplace was once a hive of activity 一片繁忙景象
+hive|n./v.|蜂房；繁忙的场所；（使）入蜂箱；（像蜜蜂般）密集群居|This marketplace was once a hive of activity
 cell|n.|蜂房巢室；细胞；单人牢房|The prisoner was locked in a cell
 ---
 cage|n.|笼子|The lion paced the floor of his cage restlessly
@@ -678,7 +678,7 @@ undergo|v.|经历；经受|I underwent so much suffering in early years that I a
 suffer|v.|遭受；受折磨；变糟|They suffered huge losses in the financial crisis
 vulnerable|adj.|易受伤的；脆弱的|The young girl looked very vulnerable
 ---
-subsistence|n.|勉强维持生活|The standard of living at that time was on the edge of subsistence 当时的生活水平处于勉强维生边缘|creature comforts 物质享受
+subsistence|n.|勉强维持生活|The standard of living at that time was on the edge of subsistence|creature comforts 物质享受
 exist|v.|存在；生存|Most scientists believe that water doesn't exist on the surface of the Moon
 exterminate|v.|消灭；根除|We've made great efforts to exterminate mosquitoes and flies
 ---
