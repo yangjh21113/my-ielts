@@ -489,10 +489,10 @@ amphibian|n./adj.|两栖动物/两栖的|Nobody knows why amphibians are disappe
 carnivore|n.|肉食动物|Lions and tigers are carnivores
 herbivore|n.|食草动物|Pandas are classified as carnivores, but they mainly have a diet of an herbivore
 ---
-creature|n.|生物；动物|The crocodile is a strange looking creature
+creature|n.|生物；动物|The crocodile is a strange-looking creature
 wildlife|n.|野生动物|Environmental pollution endangers wildlife
 fauna|n.|（尤指某一地区的）动物群|The park is also home to grizzly bears, and other Rocky Mountain faunas
-flora|n.|（尤指某一地区的）植物群|There they compiled precious documents on the manners, government, flora and fauna of the country
+flora|n.|（尤指某一地区的）植物群|There they compiled precious documents on the manners, government, religion, fauna and flora of the country
 species|n.|物种|Some species of animals have become extinct, because they could not adapt to a changing environment
 ---
 flock|n./v.|（羊或鸟）群/聚集|Sheep usually flock together
@@ -512,13 +512,13 @@ stem|v./n.|起源于；来自/茎；梗|Correct decisions stem from correct judg
 ancestor|n.|祖宗；祖先|Lions and house cats evolved from a common ancestor
 descendant|n./adj.|后裔；后代/下降的|He is a descendant of Queen Victoria
 offspring|n.|后代；子孙；产物|They have two offspring
-subgroup|n.|子群|According to a subgroup analysis, violence produce more violence
+subgroup|n.|子群|According to a subgroup analysis, violence produces more violence
 ---
 feed|v.|供养；喂养；进食|He has to work hard to feed and clothe his family
 breed|v./n.|饲养；繁殖/品种|She breeds orchids in her greenhouse
 interbreed|v.|（使）品种杂交|Fish of different shapes are difficult to interbreed
 ---
-hybridize/hybridise|v.|（使）杂交|Immediately rose breeders began to hybridize it with other red roses
+hybridize/hybridise|v.|（使）杂交|Immediately, rose breeders began to hybridise it with other red roses
 proliferate|v.|迅速增殖；剧增|Microbes proliferate rapidly
 sterility|n.|不生育|This disease causes sterility in both males and females
 ---
@@ -531,7 +531,7 @@ brood|n./v.|一窝幼鸟；孵（蛋）|The bird was trying to find food for its
 spawn|n./v.|（鱼、蛙的）卵；产卵；引起|Many sea fishes spawn in rivers
 mature|adj./v.|成熟的；成熟|You are a mature man now, you are no longer a boy|immature adj. 不成熟的，未完全发育的
 ---
-skin|n.|皮肤|When he fell he just broke the skin
+skin|n.|皮肤|When he fell, he just broke the skin
 claw|n./v.|爪；钳；鳌；爪状物/抓；挠；撕|A hen's claw has four toes
 paw|n.|（动物的）脚掌；爪子|This is a black cat with white paws
 beak|n.|鸟嘴；喙|The bird picked a hole in the ice with its beak
