@@ -539,7 +539,7 @@ beak|n.|鸟嘴；喙|The bird picked a hole in the ice with its beak
 fin|n.|鳍|In the future, shark fin soup will be off the menu at a major resort in Singapore
 wing|n.|翅膀|A seagull fluttered down with an injured wing
 plume|n.|羽毛|This is the long plume of a heron in the breeding season
-feather|n.|羽毛|A feather is very light so that we say as light as a feather|"plume" 更强调装饰性和华丽，而 "feather" 则更通用，用于描述鸟类的普通羽毛
+feather|n.|羽毛|A feather is very light, so that we say as light as a feather|"plume" 更强调装饰性和华丽，而 "feather" 则更通用，用于描述鸟类的普通羽毛
 ---
 fur|n.|软毛；毛皮|Alice is allergic to fur of cats
 bristle|n.|鬃毛；短而硬的毛，刚毛|The brush is made of animal bristles
@@ -555,7 +555,7 @@ butterfly|n.|蝴蝶|A butterfly is flying up and down among the flowers
 mosquito|n.|蚊子|The mosquito is an annoying creature
 cricket|n.|蟋蟀|A cricket in the house is good luck
 ---
-penguin|n.|企鹅|The penguin is polular with people
+penguin|n.|企鹅|The penguin is popular with people
 seal|n./v.|海豹；封条；图章；密封|Polar bears set off in search of their favorite meal-seals
 tortoise|n.|龟；陆龟|Do you remember the story about a race between the tortoise and the hare?|hare n. 野兔
 turtle|n.|海龟|If you turn over a turtle on its back, it will become helpless
@@ -568,9 +568,9 @@ panda|n.|熊猫|Pandas are loved by people all over the world
 elephant|n.|大象|A specific attribute of the elephant is its long trunk
 trunk|n.|象鼻|The elephant's trunk is powerful enough to uproot trees|这个词和植物研究那个树干是一个词
 ivory|n.|象牙|The professor lived in an ivory tower
-horn|n.|（牛羊等动物的）角；（乐器的）号|The young goat is just beginning to grow horns
+horn|n.|（牛羊等动物的）角；（乐器的）号|The young goat was just beginning to grow horns
 ---
-bear|n.|熊|The bear is a large heavy animal with thick fur
+bear|n.|熊|The bear is a large, heavy animal with thick fur
 wolf|n.|狼|The wolf snapped at the hunter's hand
 dragon|n.|龙；悍妇|Dragons are described as monsters in most western countries
 fox|n.|狐狸🦊；狡猾的人|Don't trust him. He is a sly old fox
@@ -618,7 +618,7 @@ roar|n./v.|吼叫；咆哮|The whole room rang with a roar
 ---
 rub|v./n.|擦；摩擦/困难；障碍|It is an Eskimo custom to cub noses as a greeting|the ~ 问题，困难，障碍
 creep|v.|爬行；悄悄地爬行|We take off our shoes and creep cautiously along the passage|creep along 沿着...爬行
-crawl|v.|爬；爬行；卑躬屈膝；巴结|Your must not crawl into the favor of your superior
+crawl|v.|爬；爬行；卑躬屈膝；巴结|Your must not crawl into the favour of your superiors
 ---
 habitat|n.|栖息地|The Arctic region is the habitat of the polar bear
 nest|n.|巢；窝；穴|The male hunts for food while his mate guards the nest
