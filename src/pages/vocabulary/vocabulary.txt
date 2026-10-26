@@ -639,21 +639,21 @@ gene|n.|基因|You have good genes from your parents, so you should live a long 
 germ|n.|微生物；细菌|Disinfectants are used to kill germs
 bacteria|n.|细菌；bacterium 的复数形式|Bacteria in drinking water have spread the illness
 virus|n.|病毒|My computer was accidentally infected with a virus called Trojan Horse
-microbe|n.|微生物|Would the good microbes do battle with the bad microbes and help to restore their health?
+microbe|n.|微生物|Would the good microbes do battle with the bad microbes and help to restore their health
 ---
 metabolism|n.|新陈代谢|Some people's metabolism is more efficient than others
 protein|n.|蛋白质|You need more protein to build you up
-vitamin|n.|维生素|Fresh green foodstuffs contain rich vitamins
+vitamin|n.|维生素|Fresh green foodstuffs contain rich vitamin
 ---
 secrete|v.|分泌|The kidneys secrete urine|secret n. 秘密
-excrete|v.|排泄；分泌|The function of kidneys is to excrete waste products
+excrete|v.|排泄；分泌|The function of the kidneys is to excrete waste products
 devour|v.|吞食；狼吞虎咽的吃|The lion devoured the deer
 ---
 instinct|n.|本能；天性；直觉|Don't trust anything except your instinct
 intuitive|adj.|直觉的|He seemed to have an intuitive knowledge of how I was feeling
 potential|n./adj.|潜力/潜在的|She showed great potential as an actress
 intelligence|n.|智慧；智力；情报；谍报|Use your intelligence, and you're sure to succeed some day|intelligent adj. 聪明的。an intelligence agent 情报人员。artificial intelligence 人工智能
-functional|adj.|功能的；起作用的|What are the functional benefits of the brand?
+functional|adj.|功能的；起作用的|What are the functional benefits of the brand
 ---
 sensitive|adj.|灵敏的；易担忧的；需谨慎对待的|She is sensitive to what people think of her
 flexible|adj.|灵活的；弹性的|We can visit your company on Monday or Tuesday. Our plans are fairly flexible
@@ -668,7 +668,7 @@ track|v./n.|追踪；足迹；踪迹；轨道|The hunter followed the animal's t
 trace|v./n.|追踪；查出；追溯；痕迹；少许|They traced the criminal to a house in the city|a trace of 少许；一丝。track back to 追溯到
 alternate|v.|（使）交替；（使）轮流|Sunny weather alternated with rain|alternative adj. 可供选择的 n. 可供选择的事物
 ---
-prey|n./v.|猎物；捕食|snacks track their prey by its scent
+prey|n./v.|猎物；捕食|Snakes track their prey by its scent
 predator|n.|掠夺者；捕食性动物|These predators of the African grasslands live on mice and rabbits
 victim|n.|受害者|One of the booming victims was dead on arrival in hospital
 captive|n./adj.|俘虏；被关押的；收控制的|Armed gunmen broke into the church and took the priest captive|break into 侵入，闯入
@@ -683,7 +683,7 @@ exist|v.|存在；生存|Most scientists believe that water doesn't exist on the
 exterminate|v.|消灭；根除|We've made great efforts to exterminate mosquitoes and flies
 ---
 tame|v./adj.|驯养；制服/驯服的；乏味的|The tame lions can communicate and dance together with the actors|tame nature 征服大自然
-keeper|n.|看守人；饲养员|He turned his eyes towards the food, which the keeper had brought
+keeper|n.|看守人；饲养员|He turned his eyes towards the food which the keeper had brought
 shepherd|n.|牧羊人，羊倌|The shepherd set out to look for the sheep that had wandered away|sheepdog n. 牧羊犬
 ===
 太空探索
