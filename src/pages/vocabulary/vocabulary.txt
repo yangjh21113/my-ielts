@@ -375,7 +375,7 @@ bloom|n.|花朵|The apple trees are out of bloom|out of bloom 花已凋谢，过
 scent|n./v.|气味；香味；使具有香味|The flower scents the air
 aromatic|adj.|芳香的|Aromatic plants are often used in cooking
 ---
-ripen|v.|使成熟|The sun ripens the corn|ripe adj. 熟的。ripener n. 催熟剂。Is this fruit ripe? 这个果子熟了么？
+ripen|v.|使成熟|The sun ripens the corn|ripe adj. 熟的。ripener n. 催熟剂。Is this fruit ripe 这个果子熟了么？
 fruit|v.|结果实|The apple trees fruited early this year
 wither|v.|（使）枯萎|The grapes withered on the vine|withered adj. 凋谢了的；枯萎的
 decompose|v.|分解；腐烂|You can apply heat to decompose organic compounds
@@ -397,7 +397,7 @@ logo|n.|标识；徽标|The letterhead was impressed with the company's logo
 forestry|n.|林学；林业|Mountainous areas covered with forests are the very place for foresty development
 ---
 branch|n.|树枝；分支机构；分店|The company's head office is in this city, but it has branches all over the country
-trunk|n.|树干；躯干；大箱子|Can she move that trunk by herself?
+trunk|n.|树干；躯干；大箱子|Can she move that trunk by herself
 bough|n.|大树枝|The window of her car was broken by a bough during last night's storm
 root|n./v.|根；使生根|The dog is snuffling around the root of a tree|root cause 根本原因
 ---
@@ -557,7 +557,7 @@ cricket|n.|蟋蟀|A cricket in the house is good luck
 ---
 penguin|n.|企鹅|The penguin is popular with people
 seal|n./v.|海豹；封条；图章；密封|Polar bears set off in search of their favorite meal-seals
-tortoise|n.|龟；陆龟|Do you remember the story about a race between the tortoise and the hare?|hare n. 野兔
+tortoise|n.|龟；陆龟|Do you remember the story about a race between the tortoise and the hare|hare n. 野兔
 turtle|n.|海龟|If you turn over a turtle on its back, it will become helpless
 whale|n./v.|鲸；捕鲸|We may live to see the extinction of the whale
 ---
@@ -688,7 +688,7 @@ shepherd|n.|牧羊人，羊倌|The shepherd set out to look for the sheep that h
 ===
 太空探索
 +++
-galaxy|n.|星系|The sun is only a very small start in the Galaxy|the Galaxy 银河系
+galaxy|n.|星系|The sun is only a very small star in the Galaxy|the Galaxy 银河系
 cosmos|n.|宇宙|Our world is but a small part of the cosmos
 universe|n.|宇宙；万物；世界|The depth of the universe is immeasurable
 interstellar|adj.|星际的|These elements become a part of the interstellar gas and dust
@@ -696,8 +696,8 @@ interstellar|adj.|星际的|These elements become a part of the interstellar gas
 terrestrial|adj.|地球的；陆地的|Forests are home to over 80% of terrestrial biodiversity
 celestial|adj.|天上的|The rosy light beamed like a celestial dawn
 astronomy|n.|天文学|Physics and astronomy are cognate sciences|cognate adj. 同源的；有共同起源的
-astrology|n.|占星术；占星学|Some who follow Chinese astrology, expect it to a good year
-astronaut|n.|宇航员|An american astronaut is begining a year-long trip in space
+astrology|n.|占星术；占星学|Some who follow Chinese astrology expect it to a good year
+astronaut|n.|宇航员|An american astronaut is beginning a year-long trip in space
 ---
 comet|n.|彗星|The probes will travel with the comet for a full year
 meteorite|n.|陨石|He discovered an unusual meteorite
@@ -711,31 +711,31 @@ chunk|n.|厚块|My mother bought a chunk of meat|a chunk of 一大块，一厚�
 spacecraft|n.|宇宙飞船|The spacecraft is orbiting the moon
 spaceship|n.|宇宙飞船|The scientists are able to calculate accurately when the spaceship will reach the moon
 probe|n.|太空探测器；详尽调查|Their probe into the cause of the fire proved futile
-module|n.|模块|A module is a part of a space vehicle that can work independently
+module|n.|模块|A module is part of a space vehicle that can work independently
 ---
 propulsion|n.|推进力|This aircraft works by jet propulsion
 pressure|n.|压力|We will never capitulate to pressure from outside|capitulate v. 投降
 dynamics|n.|动力学；动态|And our goal is to find out the dynamics of this problem
 motion|n.|作物；移动|Parts of the film were shown again in slow motion
 ---
-vent|n./v.|排气口；排放；发泄|When gases and steam can get vented from a valcano's cracks, it's probably not about to erupt
+vent|n./v.|排气口；排放；发泄|When gases and steam can get vented from a volcano's cracks, it's probably not about to erupt
 tail|n.|尾部|He drove into the back of my truck and smashed the tail light
 curve|n.|曲线；弧线|The stairs ascended in a graceful curve
 ---
-exploration|n.|探索|The Elizabethan age was an time of exploration and discovery
+exploration|n.|探索|The Elizabethan age was a time of exploration and discovery
 expedition|n.|远征；探险|This is an expedition to find the beginning of the Yangtze River
 flyby|n.|（航天器对行星或卫星的）飞掠|Because of the flyby height, the plane resembles an increasingly big bird
 ---
 observatory|n.|天文台|According to the observatory, there will be a total solar eclipse tomorrow
-telescope|n.|望远镜|What is the range of this telescope?
+telescope|n.|望远镜|What is the range of this telescope
 spectacle|n.|壮观的景象；奇观|The sunrise was a splendid spectacle|spectacular adj. 壮观的；壮丽的
 ---
 orbit|n.|轨道|The earth moves in an approximately circular orbit around the sun
-ecliptic|n.|黄道|Five bright planets move among the stars nearly ecliptic
-diameter|n.|直径|The earth is slightly flat at the poles so that the polar diameter is slightly less than the equatorial diameter
+ecliptic|n.|黄道|Five bright planets move among the stars near the ecliptic
+diameter|n.|直径|The earth is slightly flat at the poles, so that the polar diameter is slightly less than the equatorial diameter
 radius|n.|半径|They searched within one mile radius of the school
 ---
-substance|n.|物质；实质；要旨|Is there a basic substance that everything else is made of?
+substance|n.|物质；实质；要旨|Is there a basic substance that everything else is made of
 composition|n.|成分；构成；作品；创作|Scientists study the composition of the soil
 compound|n./adj./v.|混合物；化合物。复合的；组合的。混合|English loves compound words: "washing machine" and that sort of thing
 ---
@@ -745,8 +745,8 @@ specimen|n.|样品；标本|The biologist brought out a specimen box and showed 
 ---
 particle|n.|颗粒；微粒；极小量|There are particles of dust everywhere
 molecule|n.|分子|There is a molecule separator in the lab
-atom|n.|原子|An molecule of water is made up of two atoms of hydrogen and one atom of oxygen
-ion|n.|离子|Both of these partickes can produce ion pairs
+atom|n.|原子|A molecule of water is made up of two atoms of hydrogen and one atom of oxygen
+ion|n.|离子|Both of these particles can produce ion pairs
 electron|n.|电子|Electrons are negatively charged with electricity
 quantum|n.|量子|In this example, we employed the quantum mechanics principle
 ---
@@ -916,7 +916,7 @@ enrol/enroll|v.|登记；注册；加入|They enrolled that freshman as a member
 matriculation|n.|注册入大学|Matriculation was increasing in many universities in the 1990s
 ---
 accommodation|n.|住处；食宿招待|The authorities must provide suitble accommodation for the family
-dorm|n.|宿舍|Are you going to live in the student dorm or at home?
+dorm|n.|宿舍|Are you going to live in the student dorm or at home
 dining hall|n.|食堂|This is my first time to eat in your dining hall
 canteen|n.|水壶；[英]食堂|This canteen is much frequented by students
 ---
@@ -1127,7 +1127,7 @@ deadline|n.|截止日期|I hope we can finish this before the deadline
 course|n.|课程|She is currently doing a business studies course at Leeds
 lesson|n.|一堂课；课程；教训|The lesson from your failure is perhaps a broader one
 curriculum|n.|课程；全部课程|The staff should work together to revise the school curriculum|extra-curriculum 课外的。curriculum vitae 履历 CV
-seminar|n.|研讨会；讨论课|Why didn't you come to yesterday's seminar?
+seminar|n.|研讨会；讨论课|Why didn't you come to yesterday's seminar
 forum|n.|论坛；讨论会；公开讨论广场|The forum is now open to all small and medium-sized enterprises
 syllabus|n.|教学大纲|The syllabus changes every year
 system|n.|系统；体系；制度|The new system is still in the planning stage
@@ -1225,7 +1225,7 @@ analyse/analyze|v.|分析|We should analyze the cause and the effect of this eve
 diagnose|v.|判断；诊断|We can use a test to diagnose a variety of diseases
 infer|v.|推断；推理|From your smile, I infer that you like this drink
 deduce|v.|演绎；推论|We can deduce a conclusion from this premise|premise n. 前提
-conclude|v.|推断出；得出结论；（使）结束|What do you conclude from his explanation?
+conclude|v.|推断出；得出结论；（使）结束|What do you conclude from his explanation
 ---
 analogy|n.|类比；类推|The man drew an analogy between the human skin and a brick wall|analogous adj. 类似的。by analogy 通过类推法
 compare|v.|比较；把...比作；比得上|Your knowledge cannot yet compare with his
@@ -1308,7 +1308,7 @@ breakthrough|n.|突破|Surgeons have made a great breakthrough in kidney transpl
 gizmo|n.|小装置|The modern world is increasingly populated by intelligent gizmos, whose universal existence has removed much human labor
 patent|n./v.|专利；专利权；得到...的专利权；给...专利证|The government patented this device to its inventor
 devise|v.|设计；发明|The team is trying to devise a new system for handling mail order|device n. 装置；设备
-invent|v.|发明，创造|Do you who invented the magnetic needle?|invention n. 发明，创造。inventor n. 发明者，创造者
+invent|v.|发明，创造|Do you who invented the magnetic needle|invention n. 发明，创造。inventor n. 发明者，创造者
 discover|v.|发现|He discovered his talent for fashion design when he was very young
 ---
 disclose|v.|揭露；透露|The authority finally disclosed the truth to the press
@@ -1568,7 +1568,7 @@ syntax|n.|句法|Let's investigate the syntax of Chinese
 grammar|n.|语法；语法书|He was known for his poor grammar and punctuation
 ---
 phonetics|n.|语音学|Daniel Jones is generally referred to be the foremost authority on phonetics|phonetic adj. 语音的
-pronounce|v.|发...的音；宣布|Did I pronounce your name correctly?|pronunciation n. 发音 pronounced adj. 显著的；表达明确的
+pronounce|v.|发...的音；宣布|Did I pronounce your name correctly|pronunciation n. 发音 pronounced adj. 显著的；表达明确的
 intonation|n.|语调|Some question are spoken with a rising intonation
 inflection|n.|语调的抑扬变化|She spoken in a low voice, always without inflection|inflection point 转折点
 ---
@@ -1674,7 +1674,7 @@ recreation|n.|休闲；娱乐|She is in charge of recreation|a recreation ground
 amuse|v.|逗乐；给...提供娱乐|Harry makes up funny stories to amuse his little brother|amuse oneself 自娱自乐
 gossip|n.|闲聊；流言蜚语|I've read about it in the gossip column
 rumour/rumor|n.|谣言；传闻|The rumor soon swept the entire company
-consensus|n.|共识；一致的意见|Could we reach a consensus on this issue? Let's take a vote
+consensus|n.|共识；一致的意见|Could we reach a consensus on this issue Let's take a vote
 ---
 festival|n.|节日|This music festival will feature fireworks, live music, and barbecue
 feast|n.|盛宴；（宗教）节日|The feast was served by his mother and sisters
@@ -1806,7 +1806,7 @@ cricket|n.|板球|The cricket match was washed out my rain
 ---
 goal|n.|球门；进球得分；目的|The home side rubbed in their superiority with a further goal
 bat|n.|球拍；球棒；球板|I want to buy a new cricket bat
-racket|n.|（网球、羽毛球）球拍|Can I borrow your tennis racket?
+racket|n.|（网球、羽毛球）球拍|Can I borrow your tennis racket
 ---
 kick|n./v.|踢|Don't kick the ball into the road
 knock|v.|敲；击；撞|I was so hurried that I knocked into my teacher
@@ -1889,7 +1889,7 @@ reuse|v.|再次使用|These bottles are designed to be reused up to twenty times
 ---
 litter|n./v.|垃圾；废弃物；乱丢东西|Litter covered the cinema floor after the film
 waste|n./v.|废物；浪费|It's a waste of time to speak to her
-junk|n.|无用的东西；废物|What about junk food?
+junk|n.|无用的东西；废物|What about junk food
 landfill|n.|垃圾填埋地；垃圾填埋|Americans send more than 30 million tons of food to the landfill every year
 sewerage|n.|排水系统；污水处理系统；（=sewage）污水|Our town has a modern sewerage system
 ---
@@ -2115,11 +2115,11 @@ ugly|adj.|丑陋的|You can't persuade me to buy this ugly vase
 ---
 dress|n.|衣服；连衣裙|She wears a beautiful evening dress
 clothe|v.|给...穿衣；为...提供衣服|He had to work hard to feed and clothe the large family|clothes n. 衣服。clothing n. 衣服
-uniform|n./adj.|制服；一致的|Do you have to wear uniform if you work at McDonald's?
+uniform|n./adj.|制服；一致的|Do you have to wear uniform if you work at McDonald's
 ---
 garment|n.|（一件）衣服|This garment should be washed carefully
 laundry|n.|洗衣店；要（或正在）洗的衣服；刚洗好的衣服|There's a lot of laundry in the basket|do/hang/iron the laundry 洗/晾/熨衣服
-wardrobe|n.|衣柜；（某人的）全部服装|Can you hang this in the wardrobe please?
+wardrobe|n.|衣柜；（某人的）全部服装|Can you hang this in the wardrobe please
 ---
 overall|n./adj.|（英）（工作时穿的）罩衣；全面的|The shop assistant was wearing a white overall
 overcoat|n.|大衣|He turned his overcoat collar up
@@ -2128,7 +2128,7 @@ gown|n.|长外衣；女礼服|She put on her silk gown and went to the ball|ball
 ---
 sweater|n.|毛衣；线衣|This woolen sweater may keep you warm in winter
 jacket|n.|夹克衫|He wore a pair of dark glasses and a jacket all day long
-skirt|n.|裙子|How many skirts do you have?
+skirt|n.|裙子|How many skirts do you have
 ---
 jeans|n.|牛仔裤|Jeans are made of jean, dynim or other durable fabrics
 trousers|n.|（尤英）裤子|This pair of trousers is too tight for me
@@ -2232,7 +2232,7 @@ appetiser/appetizer|n.|开胃饮料、开胃小菜|We served some crackers and c
 cuisine|n.|菜肴、烹饪|Chinese cuisine is the perfect fusion of color, shape, appearance and flavor
 menu|n.|菜单|He called the waiter to bring the menu
 order|n./v.|订单、点的餐/点（酒菜等）|He gave his order to the waiter
-takeaway|n.|[英]外卖餐馆、外卖食物|Eat in or takeaway?
+takeaway|n.|[英]外卖餐馆、外卖食物|Eat in or takeaway
 ---
 chef|n.|厨师|There's only one chef in that grand hotel
 gourmet|n./adj.|美食家/美味佳肴的|The gourmet is very particular about food
@@ -2256,10 +2256,10 @@ mug|n.|大杯、马克杯|He asked me to make him a mug of coffee
 ---
 kettle|n.|水壶、[美]锅|The kettle is boiling
 pan|n.|平底锅、[美]烤盘|I cracked two eggs into the frying pan
-pot|n.|锅、壶|Will you help me wash up all these pots and pans?
+pot|n.|锅、壶|Will you help me wash up all these pots and pans
 ---
 stove|n.|炉子|Please warm up this milk over the stove
-furnace|n.|熔炉；暖气炉|Would you please fire up the furnace?
+furnace|n.|熔炉；暖气炉|Would you please fire up the furnace
 oven|n.|烤炉、烤箱|The bread is fresh out of the oven 新鲜出炉的面包
 ---
 tin|n.|锡、罐头|I never eat anything out of a tin
@@ -2281,7 +2281,7 @@ tobacco|n.|烟草|A high amount of money is spent on tobacco every year
 cigarette|n.|香烟|A cigarette set the dry grass on fire
 sober|adj./v.|清醒的/（使）醒酒|He was tipsy yesterday, but now he is sober|sober up （使）醒酒
 ---
-vegetable|n.|蔬菜|Is a tomato a fruit or a vegetable?
+vegetable|n.|蔬菜|Is a tomato a fruit or a vegetable
 tomato|n.|番茄|His shirt was stained with tomato juice
 potato|n.|土豆|This salad is made up of apple, pear, potato and celery
 ---
@@ -2311,9 +2311,9 @@ papaya|n.|番木瓜|I would be happy to share these bananas and papayas with you
 ---
 peach|n.|桃子|The peach is a sweet and juicy fruit
 pear|n.|梨|Would you like a pear
-plum|n.|李子、梅子|Could I have some more sugar for my plum juice?
+plum|n.|李子、梅子|Could I have some more sugar for my plum juice
 ---
-orange|n.|橙子|Would you peel me an orange?
+orange|n.|橙子|Would you peel me an orange
 melon|n.|瓜、甜瓜|We garnished the melon with strawberries
 lemon|n.|柠檬|I like orange more than lemon
 kiwi|n.|猕猴桃、奇异果|In Asia, the hardy kiwi grows well inside the shade
@@ -2332,7 +2332,7 @@ livestock|n.|家畜|He is good at breeding livestock|livestock sector 畜牧业
 chicken|n.|鸡|He has a chicken farm
 turkey|n.|火鸡|People often drink white wine with turkey
 ---
-beef|n.|牛肉|Do you like stewed beef?
+beef|n.|牛肉|Do you like stewed beef
 pork|n.|猪肉|The little girl only eats lean pork|lean adj. 瘦的
 mutton|n.|羊肉|People like to have mutton in the winter
 sausage|n.|香肠|She loves sausage and mash
@@ -2343,7 +2343,7 @@ rod|n.|杆、竿|I bought a new fishing rod last Sunday|a fishing rod
 ---
 dairy|n./adj.|乳制品、乳品店/乳制的|We bought milk at the dairy|diary n. 日记（注意拼写）。dairy products 乳制品
 milk|n./v.|奶/挤奶|I am boiling the milk
-yogurt|n.|酸奶|Do you have any low-fat yogurt?
+yogurt|n.|酸奶|Do you have any low-fat yogurt
 cream|n.|奶油|He is whipping cream
 cheese|n.|起司、奶酪|Cheese often upset her stomach|a big cheese 要员、大人物
 ---
@@ -2353,10 +2353,10 @@ sandwich|v./n.|把...夹入/三明治|She was sandwiched between two fat men
 hamburger|n.|汉堡包|I had a hamburger and a fried chicken leg
 ---
 loaf|n./v.|一条（面包）/游荡、闲逛|Half a loaf is better than no bread 聊胜于无
-pie|n.|馅饼、派|Would you like another piece of apple pie?
+pie|n.|馅饼、派|Would you like another piece of apple pie
 pizza|n.|披萨饼|I decided to go get a carryout pizza for dinner
 ---
-pasta|n.|意大利面食|Do you want chicken or pasta for dinner?
+pasta|n.|意大利面食|Do you want chicken or pasta for dinner
 spaghetti|n.|意大利细面|Spaghetti is one of my favorite foods
 soup|n.|汤|He had spoiled the soup by putting in too much salt
 ---
@@ -2387,7 +2387,7 @@ flavor/flavour|n.|味道、口味、特色、风格|You may choose anyone from t
 sour|adj.|酸的|Most green fruits are sour|sour 水果酸；sore 肌肉酸痛
 sweet|adj.|甜的、愉快的|The dish tastes a bit sweet
 bitter|adj.|苦的；痛苦的；严寒的|The medicine has a bitter taste
-spicy|adj.|辣的|Which province is famous for its hot and spicy cuisine?
+spicy|adj.|辣的|Which province is famous for its hot and spicy cuisine
 ---
 delicious|adj.|美味的|She can make a delicious meal from very simple ingredients
 yummy|adj.|美味的|This cake is really yummy
@@ -2396,7 +2396,7 @@ hunger|n.|饥饿、渴望|His hunger was soon appeased 平息、和缓
 thirsty|n.|渴的、渴望的|He was thirsty for power
 ---
 spice|n.|香料、给生活添加情趣的事|Variety is the spice of life
-sauce|n.|酱汁|Waiter, may I have some steak sauce, please?
+sauce|n.|酱汁|Waiter, may I have some steak sauce, please
 ketchup|n.|番茄酱|I want to put some ketchup on the hamburger
 ---
 perfume|n.|香味、芳香；香水|The smell of her perfume lingered in the empty house
@@ -2404,7 +2404,7 @@ ingredient|n.|成分；（烹调的）原料、因素|Chilli is a crucial ingred
 supplement|n./v.|营养补给、补贴/增补、补充|John had to get a job to supplement the family income
 digest|v.|消化、理解、领悟|Mary can't digest fat
 ---
-cook|v./n.|烹调、烧、煮/厨师|Will she cook dinner this evening?
+cook|v./n.|烹调、烧、煮/厨师|Will she cook dinner this evening
 bake|v.|烘烤、烤熟|The bread is baking in the oven
 fry|v.|油煎|The eggs are frying in the pan
 roast|v./n.|烤/烤肉|Let's have a nice roast for Sunday dinner
@@ -2414,7 +2414,7 @@ suck|v.|吮吸|Don't suck your thumb. It's so dirty
 swallow|v.|咽下、吞下|A boa swollowed its prey whole|boa n. 蟒蛇 prey n. 猎物
 lick|v.|舔|He licked his fingers
 chew|v.|咀嚼|You must chew your food well before you swallow it
-gum|n.|口香糖、树胶|Would you like some sugarless gum?
+gum|n.|口香糖、树胶|Would you like some sugarless gum
 ---
 soak|v.|浸泡、使湿透|I have soaked the beans for eight hours
 dip|v.|蘸、浸|She dipped her hand in the sea to find out how cold it was
@@ -2523,7 +2523,7 @@ mall|n.|购物中心|The local kids often hang out at the mall
 complex|n.|综合建筑群|A new sports and leisure complex will open next month
 ---
 supermarket|n.|超市|A variety of foods are sold at a supermarket
-booth|n.|售货摊；电话亭；小隔间|Would you please watch over my booth?请照料一下我的摊位号码？|a telephone booth 电话亭。a photo booth 自助快照亭
+booth|n.|售货摊；电话亭；小隔间|Would you please watch over my booth请照料一下我的摊位号码？|a telephone booth 电话亭。a photo booth 自助快照亭
 casino|n.|赌场|The city of dreams casino does not seem worried about the decline in tour groups
 studio|n.|演播室；工作室；单间公寓|The studio was filled with the scent of wild flowers
 ---
@@ -2558,7 +2558,7 @@ crane|n.|起重机；鹤|We used a crane to lift a slab of concrete
 ---
 malfunction|v.|发生故障|The computer malfunctioned and printed out wrong words
 maintain|v.|维持；维修；坚称|It is absolutely vital that food supplies should be maintained
-fix|v.|修理；使固定|My watch has stopped. Can you fix it?
+fix|v.|修理；使固定|My watch has stopped. Can you fix it
 ---
 mend|v.|修理；（使）康复|It won't take long to mend the car
 modify|v.|稍作修改|We have to modify our plan a little bit
@@ -2737,7 +2737,7 @@ underground|adj./n.|地下的；秘密的/[英]地铁|There is an underground pa
 tunnel|n.|隧道、地道|The train rolled into a tunnel and everything went black
 rail|n.|栏杆；铁路系统|The man was holding onto the rail as he walked down the stairs
 ---
-depart|v.|离开；启程|When does the next train depart?
+depart|v.|离开；启程|When does the next train depart
 arrive|v.|到达；取得成功|You must arrive at the airport at least two hours in advance
 destination|n.|目的地；终点|We eventually arrived at our destination
 ---
@@ -2838,7 +2838,7 @@ importance|n.|重要，重要性|The police officer emphasised the importance of
 significance|n.|重要性；意义|The fact has little significance for us
 ---
 organization/organisation|n.|组织；团体；机构|They have established a student organization
-association|n.|协会；团体；关联|Have you ever joined the parent teacher association?
+association|n.|协会；团体；关联|Have you ever joined the parent teacher association
 union|n.|联合；联盟；工会|The largest teachers' union supports the education reforms
 ---
 community|n.|社区；群体；（生物的）群落|To host the Olympics Games, Beijing expanded its English speaking community
@@ -2863,7 +2863,7 @@ emigrate|v.|移居国外|They did not receive the permission to emigrate to the 
 immigrate|v.|（从外地）移居；移入|Many British colonists immigrated to the new world
 ---
 reign|n./v.|君主统治的时期/统治|The reign of Queen Victoria lasted more than 60 years
-puppet|n.|玩偶；傀儡|Are we the puppets of fate?
+puppet|n.|玩偶；傀儡|Are we the puppets of fate
 throne|n.|王位；宝座|He was only eight when he ascended the throne
 crown|n./v.|王冠/为...加冕|They crowned him shortly after the old king's death
 wreath|n.|花环；花冠；花圈|A group of students placed a wreath at the tomb of the national hero
@@ -3046,7 +3046,7 @@ enrich|v.|使富有；充实|Giving much to the poor will enrich a man's store
 sufficient|adj.|足够的|We must work hard, but equally, we must get sufficient rest|insufficient adj. 不足的
 adequate|adj.|足够的；合格的|We had adequate food for a week's journey
 ---
-spare|adj./v.|多余的；空闲的/剩余|If you have a spare bed, may I stay tonight?
+spare|adj./v.|多余的；空闲的/剩余|If you have a spare bed, may I stay tonight
 saving|n.|节约；节省|A saving of twenty percent is obtainable under this scheme
 redundant|adj.|多余的；被裁减的|During the financial crisis, many workers were made redundant
 lack|n./v.|缺乏；不足/缺少；没有|Serious lack of circulating funds forced the closure of the company|circulating funds 流动资金
@@ -3093,7 +3093,7 @@ interest|n./v.|兴趣；利益；利息/使感兴趣|You must pay interest on th
 dividend|n.|股息；红利|The company declared a large dividend at the end of the year
 stock|n.|股本；股票；库存|All stock prices have jumped up this month
 ---
-account|n.|账户；解释|Have you got a bank account?
+account|n.|账户；解释|Have you got a bank account
 deposit|n.|存款；押金|The interest of the current account is lower than that of the deposit account|current account 活期存款账户
 instalment/installment|n.|（分期付款的）一期付款|Buying goods in installments has become an epidemic in recent years
 cheque/check|n.|支票|The bank cashed my check
@@ -3117,7 +3117,7 @@ cheap|adj.|廉价的；质劣价低的|Cheap shoes soon wear out
 ---
 incentive|n.|刺激；激励|Incentives differ from country to country and region to region
 accelerate|v.|加速|Good economic policies can accelerate the economic growth of a society
-prompt|v./adj.|促使/迅速的|What prompted you to do such a thing?
+prompt|v./adj.|促使/迅速的|What prompted you to do such a thing
 ---
 salary|n.|工资；（按月领的）薪水|She was employed with a salary of three thousand dollars a month
 income|n.|收入|Many staff members made an accusation that the earned incomes were not distributed upon the principle of equality
@@ -3195,7 +3195,7 @@ item|n.|条目|This is the next item on the agenda|agenda n. 议事日程;（会
 treaty|n.|条约；协议|In the treaty, both sides pledged to respect human rights
 agreement|n.|同意；协定|The agreement has raised hopes that the war may end soon
 charter|n./v.|宪章/租；包（船、车、飞机等）|The rights of our citizens are granted by the Charter
-protocol|n.|协定书；协议；礼仪|Do we need sign a contract or follow any protocol?
+protocol|n.|协定书；协议；礼仪|Do we need sign a contract or follow any protocol
 ---
 norm|n.|标准；[~s]行为准则；规范|You must adapt to the norms of the society you live in
 benchmark|n.|基准，水准点|Her performances set a new benchmark for dancers throughout the world
@@ -3304,7 +3304,7 @@ reconcile|v.|使和解；调和|The estranged couple were reconciled after a yea
 obey|v.|服从；顺从|The students obeyed the new teacher without hesitation
 succumb|v.|屈服；屈从|The president said his country would never succumb to pressure from other countries
 ---
-penalty|n.|惩罚；处罚|What is the penalty for dangerous driving?
+penalty|n.|惩罚；处罚|What is the penalty for dangerous driving
 fine|n./adj.|罚款/美好的|The judge imposed a fine of twenty pounds on him
 mortgage|v./n.|抵押（房屋、土地）借款/房贷|It is easy to get a mortgage on a house
 ownership|n.|所有权；物主身份|The equity ownership ought to be protected
@@ -3447,8 +3447,8 @@ patriot|n.|爱国者|A true patriot will never betray his country
 ---
 blame|v./n.|责备，指责/（对坏事应负的）责任|Bad workmen often blame their tools
 reproach|n./v.|责备；指责|His manners are beyond reproach 他的举止无可指摘|bring reproach on oneself 让自己丢脸
-evidence|n.|证据；根据|Can you show me any evidence for your statement?
-proof|n.|证明，证据|Have you got any proof that you own his handbag?
+evidence|n.|证据；根据|Can you show me any evidence for your statement
+proof|n.|证明，证据|Have you got any proof that you own his handbag
 ---
 terror|n.|恐惧；恐慌|His terror is so intense that he can't do anything|terrorist n. 恐怖分子。in terror 惊慌地
 terrible|adj.|可怕的；糟糕的；极严重的|The earthquake was a terrible catastrophe
@@ -3640,7 +3640,7 @@ juvenile|adj./n.|少年的/少年|The problem of juvenile delinquency calls for 
 youngster|n.|年轻人；少年|These youngsters yarn for an adventure in the wild
 youth|n.|青年时期；青春；青年|We shouldn't blame youth crime simply on unemployment
 ---
-gang|n.|一帮，一伙（常聚在一起闹事、打斗的年轻人）|Have you seen any of the gang lately?
+gang|n.|一帮，一伙（常聚在一起闹事、打斗的年轻人）|Have you seen any of the gang lately
 teenager|n.|（13 至 19 岁之间的）青少年|The survey shows that four out of five teenagers in this area have experimented with illegal drugs
 adolescence|n.|青春期|His adolescence was not a happy time for him|reach one's adolescence
 ---
@@ -3648,7 +3648,7 @@ kin|n./adj.|（统称）家属，亲戚/有血缘关系的；类似的|All his k
 folk|n.|人们；[~s]家属，亲属|You're on the list of folds I'm indebted to
 relative|n./adj.|相对的；有关的|We do not abandon our relatives when times get tough
 ---
-intimate|adj./n.|亲密的；个人隐私的/密友，至交|Do you believe these two intimates friends used to be mutual sworn enemies?
+intimate|adj./n.|亲密的；个人隐私的/密友，至交|Do you believe these two intimates friends used to be mutual sworn enemies
 dear|adj./int.|亲爱的/啊呀|Dear John, thanks for asking me to help you with the class trip
 darling|n.|亲爱的；宠儿|Oh darling, I couldn't be more pleased for you
 lover|n.|爱好者；（婚外的）情人|He and his wife are both great lovers of drama
@@ -3865,7 +3865,7 @@ shuffle|v.|洗（牌）；拖着脚走；搅乱...的次序/洗牌|With sore leg
 ---
 collide|v.|碰撞；抵触|In running around the corner, he collided with another man
 contact|n./v.|接触，联系|This remote tribe had little contact with the outside world
-connect|v.|（使）连接；（使）接通（电源等）|Has the phone been connected yet?
+connect|v.|（使）连接；（使）接通（电源等）|Has the phone been connected yet
 ---
 combine|v.|（使）联合、结合|Carbon, hydrogen, and oxygen can combine to form carbohydrates and fats
 bond|v./n.|与...黏合（或连接）/黏合；（情感的）纽带|These two different materials weren't bond together
@@ -4101,7 +4101,7 @@ sideways|adv.|向（或从、往）一侧|The dog swatted the hedgehog sideways|
 ===
 身心健康
 +++
-feel|v.|感觉到，感知；触碰|Can you feel the tension in this room?|feeling n. 感情；感觉
+feel|v.|感觉到，感知；触碰|Can you feel the tension in this room|feeling n. 感情；感觉
 mood|n.|心情，情绪；气氛|I'm not in the mood to argue with you
 emotion|n.|情绪，情感，感情|She was good at hiding her emotions
 ---
@@ -4231,7 +4231,7 @@ disease|n.|疾病|The entire population of this village was wiped out by this te
 illness|n.|疾；疾病|His illness diminished his health
 ---
 moan|n./v.|呻吟；哀悼|Each time she moved her head, she let out a moan
-infection|n.|传染；传染病；影响|Are you sure there is no danger of infection now?
+infection|n.|传染；传染病；影响|Are you sure there is no danger of infection now
 detriment|n.|损害；损害物|Smoking is now considered a detriment to health
 ---
 broken|adj.|弄坏的；破碎的|He likes to tinker with broken gadgets
@@ -4327,7 +4327,7 @@ heal|v.|治愈；愈合|The terrible wound took a long time to heal
 treatment|n.|治疗；疗法；待遇|A proper treatment will do great goods to both his body and his psychology
 check|v./n.|检查；核对/[美]账单|Do look out for spelling mistakes when you check your homework
 ---
-prescription|n.|处方；药方；秘诀|What's your prescription for a happy marriage?
+prescription|n.|处方；药方；秘诀|What's your prescription for a happy marriage
 transplant|v.|移植|The patient rejected the transplanted heart
 X-ray|n./v.|X射线/用 X 射线检查|She went to the hospital for an X-ray yesterday
 injection|n.|注射；注射物；单射（函数）|The doctor gave her an injection to alleviate the pain
@@ -4339,14 +4339,14 @@ segregate|v.|隔离|The doctor segregated the child sick with scarlet fever
 isolate|v.|使隔离；使孤立；使脱离|The farm is isolated and the nearest house is 30 kilometers away
 ---
 pharmacy|n.|药店；药剂学|In the west, you probably don't go to the hospital to buy drugs. You go to the pharmacy or drugstore
-medicine|n.|药；医学|I have a stomach ache. May I have some medicine?
+medicine|n.|药；医学|I have a stomach ache. May I have some medicine
 remedy|n.|药物；治疗法；解决方法|Your only remedy is to go to law|go to law 诉诸法律
 ---
 drug|n.|毒品；药|His medicine is a drug that can be injected or taken by mouth
 pill|n.|药丸|The doctor told him to take six pills a day until he fully recovered
 antibiotic|n.|抗生素|The factory is specialized in the production of antibiotics
 ---
-acupuncture|n.|针灸|Do you believe in Chinese acupuncture?
+acupuncture|n.|针灸|Do you believe in Chinese acupuncture
 penicillin|n.|青霉素|He gave me a second shot of penicillin
 morphine|n.|吗啡|Morphine, like cocaine, is addictive
 dose|n./v.|一剂/给...服药|Take one dose of this cough syrup three times a day
@@ -4404,7 +4404,7 @@ lively|adj.|活泼的；活跃的；栩栩如生的|He is an outgoing and lively
 ---
 lovely|adj.|可爱的；令人愉快的|The girl's rosy cheeks made her look very lovely
 fond|adj.|喜爱的；溺爱的|A fond mother may spoil her children
-favor/favour|n.|偏爱；赞同；恩惠；帮助|Would you please do me a favor, Ben?
+favor/favour|n.|偏爱；赞同；恩惠；帮助|Would you please do me a favor, Ben
 ---
 surprising|adj.|令人惊讶的；出人意料的|It is surprising that a man like that were elected
 startle|v./n.|使大吃一惊/吃惊|He was startled by the news
@@ -4550,7 +4550,7 @@ hostile|adj.|怀有敌意的；不友善的；敌对的|Ever since I got better 
 indignant|adj.|愤慨的|He is indignant at the false accusation
 radical|adj.|激进的；根本的|His opinions are very radical
 mad|adj.|发疯的；恼火的|She was almost mad with grief when her son died
-crazy|adj.|疯狂的；荒唐的|Are you crazy?
+crazy|adj.|疯狂的；荒唐的|Are you crazy
 ---
 wicked|adj.|邪恶的；缺德的|It is wicked of you to torment the poor dog
 vicious|adj.|邪恶的；不道德的|She was shocked by the vicious criticism
@@ -4608,7 +4608,7 @@ sly|adj.|狡猾的；狡诈的|She had a sly personality
 cunning|adj.|狡猾的；巧妙的|You're cunning and I can't work you out
 arbitrary|adj.|武断的；专断的；任意的|My choice was quite arbitrary
 ---
-ridiculous|adj.|荒谬的；可笑的|Who made this ridiculous rule?
+ridiculous|adj.|荒谬的；可笑的|Who made this ridiculous rule
 stupid|adj.|愚蠢的；麻木的；乏味的/傻瓜；笨蛋|The man in the post office was too stupid for words
 awkward|adj.|笨拙的；尴尬的；棘手的；不合适的|The child is still awkward with his chopsticks
 ---
@@ -4644,7 +4644,7 @@ contemporary|adj.|当代的；同时代的|These clothes are more contemporary a
 ---
 medieval|adj.|中世纪的；守旧的|Parents with a medieval attitude toward dating are not popular with the young
 century|n.|世纪；百年|It was considered one of the best films of the 20th century
-millennium|n.|一千年；千年期；千禧年|What did you do to celebrate the new millennium?
+millennium|n.|一千年；千年期；千禧年|What did you do to celebrate the new millennium
 ---
 million|num.|百万；大量|It was estimated that the damage was over 1 million dollars
 billion|num.|十亿；大量|THe human brain contains billions of nerve cells
@@ -4660,10 +4660,10 @@ modern|adj.|现代的；近代的|The girl can't adjust herself to the world of 
 recent|adj.|最近的|The vase looks old, but was a recent fake
 up-to-date|adj.|直到目前的；现代的|Up-to-date information about the research on climate change can be found on this website
 ---
-first|ord./adv.|第一/最初|What is your first impression of Beijing?
+first|ord./adv.|第一/最初|What is your first impression of Beijing
 secondly|adv.|第二；其次|To start with, we don't enough money. Secondly, we're too busy
-finally|adv.|最后；终于；决定性地|Today I finally get to look at the man that I love, and finally say, will you please marry me?
-finish|v./n.|完成；结束/结尾；最后部分|When would you finish your college course?
+finally|adv.|最后；终于；决定性地|Today I finally get to look at the man that I love, and finally say, will you please marry me
+finish|v./n.|完成；结束/结尾；最后部分|When would you finish your college course
 ---
 immediately|adv.|立即；直接地|I will then immediately send confirmation and the application process begins
 instant|n./adj.|瞬间；立即的|Just for an instant, I thought you was going to refuse
