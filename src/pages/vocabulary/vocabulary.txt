@@ -1553,7 +1553,7 @@ adversity|n.|逆境|Hardship disposes man to meet adversity. 困苦使人们愿�
 语言演化
 +++
 language|n.|语言|His misunderstanding of language was the primary cause of his other problems
-symbol|n.|象征；符号；记号|To them the monarchy is the special symbol of nationhood|symbolise=symbolize v. 象征
+symbol|n.|象征；符号；记号|To them, the monarchy is the special symbol of nationhood|symbolise=symbolize v. 象征
 sign|n./v.|符号；征兆；迹象；手势；签（名）|He made a sign for me to follow him
 gesture|n.|手势；姿势|He put his arm around her in a protective gesture
 handwriting|n.|笔记；书写|The address was in Anna's handwriting
@@ -1563,29 +1563,29 @@ wedge|n.|楔子；楔形物；楔形文字|Put a wedge under the door so that it
 knot|n.|（绳、线的）结；（树枝上的）节子|He made a knot in the rope
 ---
 linguistics|n.|语言学|He is engaged in the studies of linguistics
-semantic|adj.|语义的|There are two kinds of puns, phonetic pun and semantic pun. 双关语分为谐音双关语和语义双关语
+semantic|adj.|语义的|There are two kinds of puns, phonetic pun and semantic pun
 syntax|n.|句法|Let's investigate the syntax of Chinese
 grammar|n.|语法；语法书|He was known for his poor grammar and punctuation
 ---
 phonetics|n.|语音学|Daniel Jones is generally referred to be the foremost authority on phonetics|phonetic adj. 语音的
 pronounce|v.|发...的音；宣布|Did I pronounce your name correctly|pronunciation n. 发音 pronounced adj. 显著的；表达明确的
-intonation|n.|语调|Some question are spoken with a rising intonation
+intonation|n.|语调|Some questions are spoken with a rising intonation
 inflection|n.|语调的抑扬变化|She spoken in a low voice, always without inflection|inflection point 转折点
 ---
 dialect|n.|方言；地方话|The dialect is spoken principally in the southern areas
 accent|n.|重音；口音；读音符号|He speaks with a strong southern accent
-utterance|n.|说话；言论|His every utterance will be scrutinized 他说的每句话都会被仔细审查|scrutinize=scrutinise v. 仔细查看、审查。scrutiny n. 仔细观察、审查
+utterance|n.|说话；言论|His every utterance will be scrutinized|scrutinize=scrutinise v. 仔细查看、审查。scrutiny n. 仔细观察、审查
 oral|adj.|口头的|Students of English should have a lot of oral drills|drill n. 钻头，（尤指军事）练习 a spelling/pronunciation drill 拼写／发音练习
-verbal|adj.|口头的；言语的|Don't be afraid of verbal abuse or criticism.|nonverbal adj. 不用语言的
+verbal|adj.|口头的；言语的|Don't be afraid of verbal abuse or criticism|nonverbal adj. 不用语言的
 ---
-syllable|n.|音节|The stress is on the last syllable.
-phoneme|n.|音位|In actual speech, a phoneme is realized phonetically as a certain phone
+syllable|n.|音节|The stress is on the last syllable
+phoneme|n.|音位|In actual speech, a phoneme is realised phonetically as a certain phone
 vowel|n.|元音|Each language has a different vowel system
 consonant|n.|辅音|These are common consonant clusters at the beginning of words|像 crack 中的 cr 就是 consonant cluster
 ---
 alphabet|n.|字母表；（一种语言的）全部字母|Q comes between P and R in the English alphabet
-logogram|n.|语标，缩记符（如& 、@等） ;非字母语言的字符|ACP is the logogram of English of the African, Caribbean and Pacific state|注：感觉这个例句有问题，大家自行斟酌
-vocabulary|n.|词汇|His vocabulary was sound and his grammer was excellent
+logogram|n.|语标，缩记符（如& 、@等） ;非字母语言的字符|ACP is the logogram of English of the African, Caribbean and Pacific states|注：感觉这个例句有问题，大家自行斟酌
+vocabulary|n.|词汇|His vocabulary was sound and his grammar was excellent
 dictionary|n.|词典；字典|The dictionary is a vast treasure trove of information|treasure trove 宝库
 ---
 idiom|n.|习语|Never too old to learn is an idiom
@@ -1614,7 +1614,7 @@ adverb|n.|副词|Adverb is to describe a verb or an action
 preposition|n.|介词|You should cross out this preposition in the sentence
 conjunction|n.|连词|The word is a temporal conjunction
 ---
-consistent|adj.|一致的；（观点或看法）连贯的|The policies, which will be put into place, are clear and consistent|inconsistent adj. 不一致的。consist v. 由...组成。be consistent with 与...一致
+consistent|adj.|一致的；（观点或看法）连贯的|The policies which will be put into place are clear and consistent|inconsistent adj. 不一致的。consist v. 由...组成。be consistent with 与...一致
 complicated|adj.|复杂的|The business is a large, complicated organism|complicate v. 使复杂化
 complex|adj.|复杂的|As tools have become more and more complex, we need more complex controls to control them
 ---
@@ -1630,13 +1630,13 @@ illuminate|v.|阐释；说明；照亮|We use pictures and drawings to illuminat
 decipher|v.|译解；辨认|We can decipher the code intercepted by the broadcasting station
 eloquence|n.|雄辩；流利的口才|The audience are struck by her simple, spellbinding eloquence|be struck by 被...所触动、打动。spellbinding adj. 引人入胜的。eloquent adj. 雄辩的；有口才的
 ---
-communicate|v.|沟通；交流；传达|We communicate mostly by e-mail
+communicate|v.|沟通；交流；传达|We communicated mostly by e-mail
 discussion|n.|讨论；谈论|After a lot of discussion among the directors, the matter was settled in the end
 brainstorm|n./v.|集体自由讨论；头脑风暴；集思广益；进行头脑风暴|Managers get together and brainstorm a more permanent solution to the problem
 ---
 debate|v./n.|辩论；争论；讨论|The government is debating about the education laws|debatable adj. 有争议的。debate about/on/upon sth. 就某事进行讨论。have a debate with sb. 与某人进行辩论
-commentary|n.|评论；批评；实况报道|The conclusion of the commentary really hit the bull's eye|hit the bull's eye 一语中的；击中要害
-negotiate|v.|协商；谈判|We are not about to negotiate with terrorists.|negotiation n. 协商；谈判。negotiate about 就...进行协商
+commentary|n.|评论；批评；实况报道|The conclusion of the commentary really hit the bull's-eye|hit the bull's eye 一语中的；击中要害
+negotiate|v.|协商；谈判|We are not about to negotiate with terrorists|negotiation n. 协商；谈判。negotiate about 就...进行协商
 contention|n.|争论；争辩；观点|My contention is that the scheme will never work|content n. 内容
 ===
 娱乐运动
